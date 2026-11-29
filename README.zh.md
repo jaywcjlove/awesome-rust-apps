@@ -90,6 +90,7 @@
 
 ## 工具与实用程序
 
+- [Another](https://github.com/Zfinix/another) <img align="bottom" height="13" src="https://badgen.net/github/stars/Zfinix/another?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/Zfinix/another?style=flat&label=" /> - 在 macOS 上投屏和控制 Android 手机，内置 MCP 服务供 AI 智能体操作。
 - [Breathing Room](https://github.com/bucabay/breathing-room-app) <img align="bottom" height="13" src="https://badgen.net/github/stars/bucabay/breathing-room-app?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/bucabay/breathing-room-app?style=flat&label=" /> - macOS 磁盘空间分析、系统监控与安全清理工具。
 - [Glim](https://github.com/NeoPanic/Glim) <img align="bottom" height="13" src="https://badgen.net/github/stars/NeoPanic/Glim?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/NeoPanic/Glim?style=flat&label=" /> - 免费开源的 macOS 多格式文件查看器，可在同一工作空间阅读 Markdown、PDF、图片、JSON、CSV 和源代码。
 - [FlashTester](https://github.com/Dissimilis/FlashTester) <img align="bottom" height="13" src="https://badgen.net/github/stars/Dissimilis/FlashTester?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/Dissimilis/FlashTester?style=flat&label=" /> - 检测 U 盘、SD 卡和磁盘的虚假容量、数据丢失及读写速度。
