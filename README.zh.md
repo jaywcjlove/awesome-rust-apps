@@ -90,6 +90,7 @@
 
 ## 工具与实用程序
 
+- [404ME](https://github.com/DamienDrash/404me) <img align="bottom" height="13" src="https://badgen.net/github/stars/DamienDrash/404me?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/DamienDrash/404me?style=flat&label=" /> - 本地运行的桌面应用和命令行工具（alpha 阶段），依据 GDPR 向数据经纪商和人员搜索网站起草反对与删除请求，跟踪期限，并准备催告函和向数据保护机构的投诉。
 - [Another](https://github.com/Zfinix/another) <img align="bottom" height="13" src="https://badgen.net/github/stars/Zfinix/another?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/Zfinix/another?style=flat&label=" /> - 在 macOS 上投屏和控制 Android 手机，内置 MCP 服务供 AI 智能体操作。
 - [Breathing Room](https://github.com/bucabay/breathing-room-app) <img align="bottom" height="13" src="https://badgen.net/github/stars/bucabay/breathing-room-app?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/bucabay/breathing-room-app?style=flat&label=" /> - macOS 磁盘空间分析、系统监控与安全清理工具。
 - [Glim](https://github.com/NeoPanic/Glim) <img align="bottom" height="13" src="https://badgen.net/github/stars/NeoPanic/Glim?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/NeoPanic/Glim?style=flat&label=" /> - 免费开源的 macOS 多格式文件查看器，可在同一工作空间阅读 Markdown、PDF、图片、JSON、CSV 和源代码。
