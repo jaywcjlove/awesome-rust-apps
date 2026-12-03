@@ -383,6 +383,7 @@
 - [Trek](https://github.com/dokyit/Trek) <img align="bottom" height="13" src="https://badgen.net/github/stars/dokyit/Trek?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/dokyit/Trek?style=flat&label=" /> - 统一管理和运行 AI 编程智能体的原生桌面工作台。
 - [Unterm](https://github.com/zhitongblog/unterm) <img align="bottom" height="13" src="https://badgen.net/github/stars/zhitongblog/unterm?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/zhitongblog/unterm?style=flat&label=" /> - 跨平台终端 AI 智能体工作台，用于启动和管理智能体。
 - [Zeron](https://github.com/zeronsh/zeron) <img align="bottom" height="13" src="https://badgen.net/github/stars/zeronsh/zeron?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/zeronsh/zeron?style=flat&label=" /> - 本地管理多种编程智能体的控制平台，支持多设备同步。
+- [OneBrain Rooms](https://github.com/0xTaoZ/onebrain-rooms) <img align="bottom" height="13" src="https://badgen.net/github/stars/0xTaoZ/onebrain-rooms?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/0xTaoZ/onebrain-rooms?style=flat&label=" /> - 本地优先的 macOS 多编程智能体协作工作台，支持 Claude Code、Codex 与 Gemini 共享 Git Markdown 记忆并跨模型互审。
 
 ## 贡献者
 
