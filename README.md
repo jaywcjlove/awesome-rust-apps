@@ -239,6 +239,7 @@ Contributions are welcome via PR, and I will feature your app on my social media
 - [Muxflow](https://github.com/gal064/muxflow) <img align="bottom" height="13" src="https://badgen.net/github/stars/gal064/muxflow?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/gal064/muxflow?style=flat&label=" /> - A remote-first tmux IDE for coding agents with multi-host support and notifications.
 - [Wu](https://github.com/dstrml/wu) <img align="bottom" height="13" src="https://badgen.net/github/stars/dstrml/wu?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/dstrml/wu?style=flat&label=" /> - A lightweight native code editor with built-in AI agents.
 - [Lapce](https://github.com/lapce/lapce) <img align="bottom" height="13" src="https://badgen.net/github/stars/lapce/lapce?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/lapce/lapce?style=flat&label=" /> - Lightning-fast and powerful open-source code editor written in pure Rust with GPU acceleration.
+- [Bebok](https://github.com/henrykbrzoska/bebok) <img align="bottom" height="13" src="https://badgen.net/github/stars/henrykbrzoska/bebok?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/henrykbrzoska/bebok?style=flat&label=" /> - A local-first AI coding agent with a Rust engine and Tauri desktop app, supporting any LLM provider, MCP, sub-agents, and in-browser verification.
 
 ## Finance
 
