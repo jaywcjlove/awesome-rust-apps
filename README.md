@@ -392,6 +392,7 @@ Contributions are welcome via PR, and I will feature your app on my social media
 - [Trek](https://github.com/dokyit/Trek) <img align="bottom" height="13" src="https://badgen.net/github/stars/dokyit/Trek?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/dokyit/Trek?style=flat&label=" /> - A native desktop workbench for managing and running AI coding agents in one place.
 - [Unterm](https://github.com/zhitongblog/unterm) <img align="bottom" height="13" src="https://badgen.net/github/stars/zhitongblog/unterm?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/zhitongblog/unterm?style=flat&label=" /> - A cross-platform cockpit for running and managing terminal AI agents.
 - [Zeron](https://github.com/zeronsh/zeron) <img align="bottom" height="13" src="https://badgen.net/github/stars/zeronsh/zeron?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/zeronsh/zeron?style=flat&label=" /> - A local control plane for managing coding agents, with optional multi-device sync.
+- [JoeBro Desktop](https://github.com/joexk1/JoeBro-Desktop) <img align="bottom" height="13" src="https://badgen.net/github/stars/joexk1/JoeBro-Desktop?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/joexk1/JoeBro-Desktop?style=flat&label=" /> - A local-first workspace for AI coding agents and local models on Windows and Linux, with shared memory and no account.
 
 
 ## Contributors
