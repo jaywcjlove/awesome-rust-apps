@@ -210,6 +210,7 @@
 - [Multron Download Manager](https://github.com/Multron-Community/Multron-Download-Manager) <img align="bottom" height="13" src="https://badgen.net/github/stars/Multron-Community/Multron-Download-Manager?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/Multron-Community/Multron-Download-Manager?style=flat&label=" /> - 跨平台下载管理器，支持文件、在线视频和种子下载。
 - [Zond](https://github.com/zond-rs/zond) <img align="bottom" height="13" src="https://badgen.net/github/stars/zond-rs/zond?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/zond-rs/zond?style=flat&label=" /> - 网络扫描工具，用于发现主机、端口和服务，并识别发行版已修复的漏洞。
 - [Panoply](https://github.com/anzal1/panoply) <img align="bottom" height="13" src="https://badgen.net/github/stars/anzal1/panoply?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/anzal1/panoply?style=flat&label=" /> - 在设备上运行的桌面应用，提供 PDF、图像、视频和音频工具，以及 OCR 和证件照。
+- [Fresher](https://github.com/AlexSergey/fresher) <img align="bottom" height="13" src="https://badgen.net/github/stars/AlexSergey/fresher?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/AlexSergey/fresher?style=flat&label=" /> - 面向开发者的 macOS 磁盘清理工具，Rust 内核，每个类别都标注风险等级，删除前需确认并移入废纸篓，无遥测。
 
 ## 通讯
 
