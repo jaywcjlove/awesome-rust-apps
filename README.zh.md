@@ -241,6 +241,7 @@
 ## 开发
 
 - [FluxCode](https://github.com/MuaraAI/FluxCode) <img align="bottom" height="13" src="https://badgen.net/github/stars/MuaraAI/FluxCode?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/MuaraAI/FluxCode?style=flat&label=" /> - 跨平台 AI 代码编辑器，集成智能体、终端与 Git 工具。
+- [Kagan](https://github.com/kagan-sh/kagan) <img align="bottom" height="13" src="https://badgen.net/github/stars/kagan-sh/kagan?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/kagan-sh/kagan?style=flat&label=" /> - 内置 AI 编程智能体、支持 AI 扩展插件的集成开发环境。
 - [Kiri](https://github.com/libracoder/kiri) <img align="bottom" height="13" src="https://badgen.net/github/stars/libracoder/kiri?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/libracoder/kiri?style=flat&label=" /> - 跨平台容器运行时，可运行 Docker 镜像并兼容 Docker CLI、Compose 和 buildx。
 - [Lokyr](https://github.com/sephiroth74/lokyr) <img align="bottom" height="13" src="https://badgen.net/github/stars/sephiroth74/lokyr?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/sephiroth74/lokyr?style=flat&label=" /> - 插件化的 macOS 终端模拟器，支持 AI 编程智能体。
 - [Muxflow](https://github.com/gal064/muxflow) <img align="bottom" height="13" src="https://badgen.net/github/stars/gal064/muxflow?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/gal064/muxflow?style=flat&label=" /> - 面向编程智能体的远程优先 tmux IDE，支持多主机及桌面和手机通知。
