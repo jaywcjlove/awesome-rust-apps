@@ -271,6 +271,7 @@
 - [Splat](https://github.com/sventmueller/splat) <img align="bottom" height="13" src="https://badgen.net/github/stars/sventmueller/splat?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/sventmueller/splat?style=flat&label=" /> - macOS 原生 Markdown 编辑器，支持直接编辑源码与实时预览。
 - [Textus](https://github.com/CatVinci-Studio/Textus) <img align="bottom" height="13" src="https://badgen.net/github/stars/CatVinci-Studio/Textus?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/CatVinci-Studio/Textus?style=flat&label=" /> - 新一代 AI 辅助 Markdown 编辑器。
 - [Tingo 听过](https://github.com/tancheng33/tingo) <img align="bottom" height="13" src="https://badgen.net/github/stars/tancheng33/tingo?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/tancheng33/tingo?style=flat&label=" /> - 本地录音与转写的中文会议纪要工具，结论可追溯至原话。
+- [Tisty](https://github.com/rgdevment/Tisty) <img align="bottom" height="13" src="https://badgen.net/github/stars/rgdevment/Tisty?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/rgdevment/Tisty?style=flat&label=" /> - 本地知识与任务管理工具，让用户和 AI 编程助手共享长期工作记忆。
 
 ## 办公
 
