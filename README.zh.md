@@ -220,6 +220,7 @@
 - [Zond](https://github.com/zond-rs/zond) <img align="bottom" height="13" src="https://badgen.net/github/stars/zond-rs/zond?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/zond-rs/zond?style=flat&label=" /> - 网络扫描工具，用于发现主机、端口和服务，并识别发行版已修复的漏洞。
 - [Panoply](https://github.com/anzal1/panoply) <img align="bottom" height="13" src="https://badgen.net/github/stars/anzal1/panoply?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/anzal1/panoply?style=flat&label=" /> - 在设备上运行的桌面应用，提供 PDF、图像、视频和音频工具，以及 OCR 和证件照。
 - [Fresher](https://github.com/AlexSergey/fresher) <img align="bottom" height="13" src="https://badgen.net/github/stars/AlexSergey/fresher?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/AlexSergey/fresher?style=flat&label=" /> - 面向开发者的 macOS 磁盘清理工具，Rust 内核，每个类别都标注风险等级，删除前需确认并移入废纸篓，无遥测。
+- [HadesHelm](https://github.com/yungSNAT/HadesHelm) <img align="bottom" height="13" src="https://badgen.net/github/stars/yungSNAT/HadesHelm?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/yungSNAT/HadesHelm?style=flat&label=" /> - 帮你准备依据澳大利亚《隐私法》向数据经纪商提出的请求，由你用自己的邮箱发送。
 
 ## 通讯
 
@@ -253,6 +254,8 @@
 - [Wu](https://github.com/dstrml/wu) <img align="bottom" height="13" src="https://badgen.net/github/stars/dstrml/wu?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/dstrml/wu?style=flat&label=" /> - 轻量级原生代码编辑器，内置 AI 智能体。
 - [Lapce](https://github.com/lapce/lapce) <img align="bottom" height="13" src="https://badgen.net/github/stars/lapce/lapce?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/lapce/lapce?style=flat&label=" /> - 基于纯 Rust 构建并支持 GPU 加速的高性能、极速开源代码编辑器。
 - [Bebok](https://github.com/henrykbrzoska/bebok) <img align="bottom" height="13" src="https://badgen.net/github/stars/henrykbrzoska/bebok?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/henrykbrzoska/bebok?style=flat&label=" /> - 本地优先的 AI 编程智能体，基于 Rust 引擎和 Tauri 桌面应用，支持任意 LLM 提供商、MCP、子智能体编排及内置浏览器验证。
+- [Alcuin](https://github.com/yungSNAT/Alcuin) <img align="bottom" height="13" src="https://badgen.net/github/stars/yungSNAT/Alcuin?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/yungSNAT/Alcuin?style=flat&label=" /> - 让编程智能体把 ChatGPT 用作代码审查者的命令行工具和 MCP 服务器，每个回答都保存为持久会话。
+- [BigSister](https://github.com/yungSNAT/BigSister) <img align="bottom" height="13" src="https://badgen.net/github/stars/yungSNAT/BigSister?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/yungSNAT/BigSister?style=flat&label=" /> - 根据编程智能体自己的会话记录，显示其 token 用在哪里的命令行工具。
 
 ## 财务
 
@@ -275,6 +278,7 @@
 - [Textus](https://github.com/CatVinci-Studio/Textus) <img align="bottom" height="13" src="https://badgen.net/github/stars/CatVinci-Studio/Textus?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/CatVinci-Studio/Textus?style=flat&label=" /> - 新一代 AI 辅助 Markdown 编辑器。
 - [Tingo 听过](https://github.com/tancheng33/tingo) <img align="bottom" height="13" src="https://badgen.net/github/stars/tancheng33/tingo?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/tancheng33/tingo?style=flat&label=" /> - 本地录音与转写的中文会议纪要工具，结论可追溯至原话。
 - [Tisty](https://github.com/rgdevment/Tisty) <img align="bottom" height="13" src="https://badgen.net/github/stars/rgdevment/Tisty?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/rgdevment/Tisty?style=flat&label=" /> - 本地知识与任务管理工具，让用户和 AI 编程助手共享长期工作记忆。
+- [Laconic](https://github.com/yungSNAT/Laconic) <img align="bottom" height="13" src="https://badgen.net/github/stars/yungSNAT/Laconic?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/yungSNAT/Laconic?style=flat&label=" /> - 面向 AI 智能体的澳大利亚英语文风检查器和写作技能。
 
 ## 办公
 
@@ -318,6 +322,7 @@
 - [Rollcopy](https://github.com/ankurk91/rollcopy-desktop-app) <img align="bottom" height="13" src="https://badgen.net/github/stars/ankurk91/rollcopy-desktop-app?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/ankurk91/rollcopy-desktop-app?style=flat&label=" /> - Linux 应用，通过 USB 从 iPhone 复制照片和视频，并将 HEIC 转为 JPG、MOV 转为 MP4。
 - [Shotnix](https://github.com/OMARVII/Shotnix) <img align="bottom" height="13" src="https://badgen.net/github/stars/OMARVII/Shotnix?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/OMARVII/Shotnix?style=flat&label=" /> - 原生 Mac 应用，支持截图、屏幕录制与视频编辑，所有内容均保存在本地。
 - [Snow Shot](https://github.com/mg-chao/snow-shot) <img align="bottom" height="13" src="https://badgen.net/github/stars/mg-chao/snow-shot?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/mg-chao/snow-shot?style=flat&label=" /> - 支持 Windows 和 macOS 的截图、标注与屏幕录制工具。
+- [ApollinaireASCII](https://github.com/yungSNAT/ApollinaireASCII) <img align="bottom" height="13" src="https://badgen.net/github/stars/yungSNAT/ApollinaireASCII?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/yungSNAT/ApollinaireASCII?style=flat&label=" /> - 用于 ASCII 文字艺术的 Rust 库、命令行工具和浏览器编辑器：静态图案、方块字和动画。
 
 ## 视频与音频
 
