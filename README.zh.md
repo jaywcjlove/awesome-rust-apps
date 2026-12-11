@@ -221,6 +221,7 @@
 - [Panoply](https://github.com/anzal1/panoply) <img align="bottom" height="13" src="https://badgen.net/github/stars/anzal1/panoply?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/anzal1/panoply?style=flat&label=" /> - 在设备上运行的桌面应用，提供 PDF、图像、视频和音频工具，以及 OCR 和证件照。
 - [Fresher](https://github.com/AlexSergey/fresher) <img align="bottom" height="13" src="https://badgen.net/github/stars/AlexSergey/fresher?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/AlexSergey/fresher?style=flat&label=" /> - 面向开发者的 macOS 磁盘清理工具，Rust 内核，每个类别都标注风险等级，删除前需确认并移入废纸篓，无遥测。
 - [HadesHelm](https://github.com/yungSNAT/HadesHelm) <img align="bottom" height="13" src="https://badgen.net/github/stars/yungSNAT/HadesHelm?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/yungSNAT/HadesHelm?style=flat&label=" /> - 帮你准备依据澳大利亚《隐私法》向数据经纪商提出的请求，由你用自己的邮箱发送。
+- [dimlark](https://github.com/AndryRoby/dimlark) <img align="bottom" height="13" src="https://badgen.net/github/stars/AndryRoby/dimlark?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/AndryRoby/dimlark?style=flat&label=" /> - 小巧的原生 Windows 系统托盘应用，通过 DDC/CI 调节所有显示器的亮度，并带夜间模式。
 
 ## 通讯
 
@@ -418,6 +419,7 @@
 - [Zeron](https://github.com/zeronsh/zeron) <img align="bottom" height="13" src="https://badgen.net/github/stars/zeronsh/zeron?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/zeronsh/zeron?style=flat&label=" /> - 本地管理多种编程智能体的控制平台，支持多设备同步。
 - [OneBrain Rooms](https://github.com/0xTaoZ/onebrain-rooms) <img align="bottom" height="13" src="https://badgen.net/github/stars/0xTaoZ/onebrain-rooms?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/0xTaoZ/onebrain-rooms?style=flat&label=" /> - 本地优先的 macOS 多编程智能体协作工作台，支持 Claude Code、Codex 与 Gemini 共享 Git Markdown 记忆并跨模型互审。
 - [JoeBro Desktop](https://github.com/joexk1/JoeBro-Desktop) <img align="bottom" height="13" src="https://badgen.net/github/stars/joexk1/JoeBro-Desktop?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/joexk1/JoeBro-Desktop?style=flat&label=" /> - 适用于 Windows 和 Linux 的本地优先 AI 智能体工作区，支持编程智能体与本地模型，共享记忆，无需账号。
+- [TrayHawk](https://github.com/AndryRoby/trayhawk) <img align="bottom" height="13" src="https://badgen.net/github/stars/AndryRoby/trayhawk?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/AndryRoby/trayhawk?style=flat&label=" /> - 小巧的原生 Windows 应用，实时查看你所有的 Claude Code 会话和账号。
 
 ## 贡献者
 
