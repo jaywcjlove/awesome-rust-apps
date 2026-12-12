@@ -221,6 +221,7 @@
 - [Panoply](https://github.com/anzal1/panoply) <img align="bottom" height="13" src="https://badgen.net/github/stars/anzal1/panoply?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/anzal1/panoply?style=flat&label=" /> - 在设备上运行的桌面应用，提供 PDF、图像、视频和音频工具，以及 OCR 和证件照。
 - [Fresher](https://github.com/AlexSergey/fresher) <img align="bottom" height="13" src="https://badgen.net/github/stars/AlexSergey/fresher?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/AlexSergey/fresher?style=flat&label=" /> - 面向开发者的 macOS 磁盘清理工具，Rust 内核，每个类别都标注风险等级，删除前需确认并移入废纸篓，无遥测。
 - [HadesHelm](https://github.com/yungSNAT/HadesHelm) <img align="bottom" height="13" src="https://badgen.net/github/stars/yungSNAT/HadesHelm?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/yungSNAT/HadesHelm?style=flat&label=" /> - 帮你准备依据澳大利亚《隐私法》向数据经纪商提出的请求，由你用自己的邮箱发送。
+- [vtop2](https://github.com/voquanghoa/vtop2) <img align="bottom" height="13" src="https://badgen.net/github/stars/voquanghoa/vtop2?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/voquanghoa/vtop2?style=flat&label=" /> - 终端里的图形化活动监视器，带有实时 CPU 和内存图表以及进程列表，是 vtop 的 Rust 重写版。
 
 ## 通讯
 
