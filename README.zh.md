@@ -359,6 +359,7 @@
 - [Voltip](https://github.com/sunerpy/voltip) <img align="bottom" height="13" src="https://badgen.net/github/stars/sunerpy/voltip?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/sunerpy/voltip?style=flat&label=" /> - 按住说话的语音输入工具，支持 Windows、macOS、Linux 和 Android，可本地或云端识别并用 AI 润色。
 - [TypeAloud](https://github.com/hellotaotao/typealoud) <img align="bottom" height="13" src="https://badgen.net/github/stars/hellotaotao/typealoud?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/hellotaotao/typealoud?style=flat&label=" /> - 按住说话、松手出字的语音输入工具，支持 macOS 和 Windows，用 Qwen3-ASR 在本机转写，中英混说也能识别。
 - [Zenith](https://github.com/tonieninja/zenith-player) <img align="bottom" height="13" src="https://badgen.net/github/stars/tonieninja/zenith-player?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/tonieninja/zenith-player?style=flat&label=" /> - 非官方 YouTube Music 桌面播放器，支持同步歌词、15 段均衡器和离线下载。
+- [ZeroLog Native Music Player](https://github.com/ZerologCH/native-music-player) <img align="bottom" height="13" src="https://badgen.net/github/stars/ZerologCH/native-music-player?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/ZerologCH/native-music-player?style=flat&label=" /> - 支持 Windows、Linux 和 Android 的原生音乐播放器，支持 Spotify、YouTube Music 歌单、本地音频播放与 10 段均衡器。
 
 ## AI 与机器学习
 
