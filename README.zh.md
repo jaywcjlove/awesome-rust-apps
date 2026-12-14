@@ -258,6 +258,7 @@
 - [Bebok](https://github.com/henrykbrzoska/bebok) <img align="bottom" height="13" src="https://badgen.net/github/stars/henrykbrzoska/bebok?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/henrykbrzoska/bebok?style=flat&label=" /> - 本地优先的 AI 编程智能体，基于 Rust 引擎和 Tauri 桌面应用，支持任意 LLM 提供商、MCP、子智能体编排及内置浏览器验证。
 - [Alcuin](https://github.com/yungSNAT/Alcuin) <img align="bottom" height="13" src="https://badgen.net/github/stars/yungSNAT/Alcuin?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/yungSNAT/Alcuin?style=flat&label=" /> - 让编程智能体把 ChatGPT 用作代码审查者的命令行工具和 MCP 服务器，每个回答都保存为持久会话。
 - [BigSister](https://github.com/yungSNAT/BigSister) <img align="bottom" height="13" src="https://badgen.net/github/stars/yungSNAT/BigSister?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/yungSNAT/BigSister?style=flat&label=" /> - 根据编程智能体自己的会话记录，显示其 token 用在哪里的命令行工具。
+- [Universal Computer Use (UCU)](https://github.com/betoxf/universal-computer-use) <img align="bottom" height="13" src="https://badgen.net/github/stars/betoxf/universal-computer-use?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/betoxf/universal-computer-use?style=flat&label=" /> - macOS MCP 服务器，让编程智能体在后台读取、点击和输入 Mac 应用，不会移动鼠标指针或抢走焦点。
 
 ## 财务
 
