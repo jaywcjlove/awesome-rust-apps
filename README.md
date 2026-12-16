@@ -85,6 +85,7 @@ Contributions are welcome via PR, and I will feature your app on my social media
 - [Input Methods](#input-methods)
 - [Graphics & Design](#graphics--design)
 - [Video & Audio](#video--audio)
+- [Games](#games)
 - [AI & Machine Learning](#ai--machine-learning)
 
 <!--idoc:ignore:end-->
@@ -369,6 +370,10 @@ Contributions are welcome via PR, and I will feature your app on my social media
 - [Voltip](https://github.com/sunerpy/voltip) <img align="bottom" height="13" src="https://badgen.net/github/stars/sunerpy/voltip?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/sunerpy/voltip?style=flat&label=" /> - Push-to-talk dictation for Windows, macOS, Linux and Android with on-device or cloud speech recognition and AI polish.
 - [TypeAloud](https://github.com/hellotaotao/typealoud) <img align="bottom" height="13" src="https://badgen.net/github/stars/hellotaotao/typealoud?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/hellotaotao/typealoud?style=flat&label=" /> - Hold-to-talk dictation for macOS and Windows that transcribes on-device with Qwen3-ASR, including mixed Chinese and English.
 - [Zenith](https://github.com/tonieninja/zenith-player) <img align="bottom" height="13" src="https://badgen.net/github/stars/tonieninja/zenith-player?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/tonieninja/zenith-player?style=flat&label=" /> - Unofficial YouTube Music desktop player with synced lyrics, a 15-band EQ and offline downloads.
+
+## Games
+
+- [KChess](https://github.com/ketansingrole/KChess) <img align="bottom" height="13" src="https://badgen.net/github/stars/ketansingrole/KChess?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/ketansingrole/KChess?style=flat&label=" /> - A desktop chess app for Windows, macOS and Linux to play Stockfish or rated games on Lichess, review games with Stockfish, and train with Lichess puzzles.
 
 ## AI & Machine Learning
 
