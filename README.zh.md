@@ -227,8 +227,9 @@
 
 ## 通讯
 
-- [FinchGram](https://github.com/FinchGram/FinchGram) <img align="bottom" height="13" src="https://badgen.net/github/stars/FinchGram/FinchGram?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/FinchGram/FinchGram?style=flat&label=" /> - 非官方开源的 Telegram macOS 桌面客户端。
 - [Aster Mail](https://github.com/Aster-Privacy/Aster-Mail) <img align="bottom" height="13" src="https://badgen.net/github/stars/Aster-Privacy/Aster-Mail?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/Aster-Privacy/Aster-Mail?style=flat&label=" /> - 端到端加密的邮件客户端，支持桌面和网页，基于 Tauri 构建。
+- [FinchGram](https://github.com/FinchGram/FinchGram) <img align="bottom" height="13" src="https://badgen.net/github/stars/FinchGram/FinchGram?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/FinchGram/FinchGram?style=flat&label=" /> - 非官方开源的 Telegram macOS 桌面客户端。
+- [Nimbra](https://github.com/nimbra-mail/desktop) <img align="bottom" height="13" src="https://badgen.net/github/stars/nimbra-mail/desktop?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/nimbra-mail/desktop?style=flat&label=" /> - 跨平台邮件客户端，支持多账户统一收件箱与搜索。
 - [OpenWren](https://github.com/VinceGHER/openwren) <img align="bottom" height="13" src="https://badgen.net/github/stars/VinceGHER/openwren?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/VinceGHER/openwren?style=flat&label=" /> - 注重隐私的桌面邮件客户端，支持 Gmail 和 IMAP 账户。
 
 ## 云存储
