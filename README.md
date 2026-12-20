@@ -78,6 +78,7 @@ Contributions are welcome via PR, and I will feature your app on my social media
 - [Database](#database)
 - [Development](#development)
 - [Finance](#finance)
+- [Mobile](#mobile)
 - [Notes & Writing](#notes--writing)
 - [Office](#office)
 - [Productivity](#productivity)
@@ -275,6 +276,10 @@ Contributions are welcome via PR, and I will feature your app on my social media
 - [Hourmint](https://github.com/abdurrahmanriyad/hourmint) <img align="bottom" height="13" src="https://badgen.net/github/stars/abdurrahmanriyad/hourmint?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/abdurrahmanriyad/hourmint?style=flat&label=" /> - A native macOS app for tracking work hours and billing clients.
 - [MythManDay](https://github.com/ljl8086/mythmanday) <img align="bottom" height="13" src="https://badgen.net/github/stars/ljl8086/mythmanday?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/ljl8086/mythmanday?style=flat&label=" /> - A local-first timesheet and billing platform for auditable man-day tracking.
 - [Zielzeit](https://github.com/Mannafee/zielzeit-scalable-capital) <img align="bottom" height="13" src="https://badgen.net/github/stars/Mannafee/zielzeit-scalable-capital?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/Mannafee/zielzeit-scalable-capital?style=flat&label=" /> - A macOS menu bar tracker that projects when your Scalable Capital portfolio will reach its goal.
+
+## Mobile
+
+- [Sidelight](https://github.com/second-light/sidelight) <img align="bottom" height="13" src="https://badgen.net/github/stars/second-light/sidelight?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/second-light/sidelight?style=flat&label=" /> - An iOS app sideloading manager with automatic app renewal and updates.
 
 ## Notes & Writing
 

@@ -78,6 +78,7 @@
 - [数据库](#数据库)
 - [开发](#开发)
 - [财务](#财务)
+- [移动应用](#移动应用)
 - [笔记与写作](#笔记与写作)
 - [办公](#办公)
 - [效率](#效率)
@@ -269,6 +270,10 @@
 - [Hourmint](https://github.com/abdurrahmanriyad/hourmint) <img align="bottom" height="13" src="https://badgen.net/github/stars/abdurrahmanriyad/hourmint?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/abdurrahmanriyad/hourmint?style=flat&label=" /> - 原生 macOS 工时记录与客户计费应用。
 - [MythManDay](https://github.com/ljl8086/mythmanday) <img align="bottom" height="13" src="https://badgen.net/github/stars/ljl8086/mythmanday?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/ljl8086/mythmanday?style=flat&label=" /> - 本地优先的工时与计费平台，用于记录可审计的人日。
 - [Zielzeit](https://github.com/Mannafee/zielzeit-scalable-capital) <img align="bottom" height="13" src="https://badgen.net/github/stars/Mannafee/zielzeit-scalable-capital?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/Mannafee/zielzeit-scalable-capital?style=flat&label=" /> - macOS 菜单栏投资组合追踪工具，可预测 Scalable Capital 资产何时达到目标。
+
+## 移动应用
+
+- [Sidelight](https://github.com/second-light/sidelight) <img align="bottom" height="13" src="https://badgen.net/github/stars/second-light/sidelight?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/second-light/sidelight?style=flat&label=" /> - iOS 应用侧载管理工具，支持自动续签和更新。
 
 ## 笔记与写作
 
