@@ -304,6 +304,7 @@
 - [RestGuard](https://github.com/HansTanzi/RestGuard) <img align="bottom" height="13" src="https://badgen.net/github/stars/HansTanzi/RestGuard?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/HansTanzi/RestGuard?style=flat&label=" /> - 跨平台休息提醒工具，可通过系统级遮罩强制休息。
 - [Stage Manager](https://github.com/eugene-tea/stage-manager) <img align="bottom" height="13" src="https://badgen.net/github/stars/eugene-tea/stage-manager?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/eugene-tea/stage-manager?style=flat&label=" /> - 仿照 Apple 台前调度并提供可选增强功能的 macOS 窗口管理应用。
 - [SuperBot](https://github.com/davidondrej/superbot) <img align="bottom" height="13" src="https://badgen.net/github/stars/davidondrej/superbot?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/davidondrej/superbot?style=flat&label=" /> - 自托管的 AI 智能体团队管理平台，每个智能体拥有独立对话和记忆。
+- [Tempro](https://github.com/Piwqust/tempro) <img align="bottom" height="13" src="https://badgen.net/github/stars/Piwqust/tempro?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/Piwqust/tempro?style=flat&label=" /> - 适用于 Windows 的自动时间追踪工具，按项目归类活动，数据保存在本地加密数据库中，并提供从单日到全年的报告。
 
 ## 阅读与研究
 
