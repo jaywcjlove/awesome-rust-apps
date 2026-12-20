@@ -65,9 +65,19 @@
 [![Awesome Mac](https://jaywcjlove.github.io/sb/ico/awesome.svg)](https://github.com/jaywcjlove/awesome-mac)
 [![english](https://jaywcjlove.github.io/sb/lang/english.svg)](README.md)
 
-本列表收集使用 `Rust` 构建的开源应用和工具，涵盖跨平台桌面应用及其他实用项目。
+本列表收集使用 **`Rust`** 构建的开源应用和工具，涵盖跨平台桌面应用及其他实用项目。
 
-欢迎通过 PR 提交你的开源项目，我会在我的社交媒体账号 ([𝕏](https://x.com/jaywcjlove)) 上推荐你的应用。
+欢迎通过 PR 提交你的开源项目。对于收录的优秀项目，我也会通过我的社交媒体账号（[𝕏](https://x.com/jaywcjlove)）进行推荐。
+
+**平台图标说明**：平台图标显示在应用介绍之后，用于标识项目支持的操作系统：
+
+![][MACOS] 表示支持 **macOS**；\
+![][WINDOWS] 表示支持 **Windows**；\
+![][LINUX] 表示支持 **Linux**；\
+
+如果没有标注平台图标，表示项目支持 **macOS、Windows 和 Linux 三个平台**；如果只显示部分图标，则表示项目仅支持图标所标注的平台。
+
+**注意：**目前列表中的平台信息尚未逐一核实和标注，欢迎大家主动为项目补充对应的平台图标，让列表信息更加准确、完善。
 
 <!--idoc:ignore:start-->
 ## 目录
@@ -447,3 +457,7 @@
 [![Creative Commons License](https://licensebuttons.net/l/by/4.0/88x31.png)](https://creativecommons.org/licenses/by/4.0/)
 
 This work is licensed under a [Creative Commons Attribution 4.0 International License](https://creativecommons.org/licenses/by/4.0/).
+
+[MACOS]: https://jaywcjlove.github.io/sb/ico/min-mac.svg "for macOS"
+[WINDOWS]: https://jaywcjlove.github.io/sb/ico/min-win.svg "for Windows"
+[LINUX]: https://jaywcjlove.github.io/sb/ico/min-linux.svg "for Linux"

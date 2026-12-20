@@ -65,9 +65,19 @@ Awesome Open-Source Rust Apps
 [![Awesome Mac](https://jaywcjlove.github.io/sb/ico/awesome.svg)](https://github.com/jaywcjlove/awesome-mac)
 [![中文](https://jaywcjlove.github.io/sb/lang/chinese.svg)](README.zh.md)
 
-This list curates open-source applications and tools built with `Rust`, including cross-platform desktop apps and other useful projects.
+This list collects open-source applications and tools built with **`Rust`**, covering cross-platform desktop applications and other useful projects.
 
-Contributions are welcome via PR, and I will feature your app on my social media account ([𝕏](https://x.com/jaywcjlove)).
+Contributions are welcome! Feel free to submit your open-source projects via PR. I'll also feature selected projects on my social media account ([𝕏](https://x.com/jaywcjlove)).
+
+**Platform Icons:** Icons are displayed after each project description to indicate the operating systems it supports:
+
+![][MACOS] Indicates support for **macOS**;  
+![][WINDOWS] Indicates support for **Windows**;  
+![][LINUX] Indicates support for **Linux**.
+
+If no platform icons are displayed, it means the project supports all three platforms: **macOS, Windows, and Linux**. If only some icons are displayed, the project supports only the platforms indicated by those icons.
+
+**Note:** Platform support information has not yet been individually verified or fully annotated throughout the list. Contributions to add the appropriate platform icons are welcome! This will help make the list more accurate and complete.
 
 <!--idoc:ignore:start-->
 ## Contents
@@ -114,7 +124,7 @@ Contributions are welcome via PR, and I will feature your app on my social media
 - [StoneSVN](https://github.com/firzen/StoneSVN) <img align="bottom" height="13" src="https://badgen.net/github/stars/firzen/StoneSVN?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/firzen/StoneSVN?style=flat&label=" /> - A cross-platform SVN client for reviewing changes and managing partial commits.
 - [Glim](https://github.com/NeoPanic/Glim) <img align="bottom" height="13" src="https://badgen.net/github/stars/NeoPanic/Glim?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/NeoPanic/Glim?style=flat&label=" /> - An open-source multi-format file viewer with Markdown, documents, and data preview.
 - [Dashledge](https://github.com/dgruhin-hrizn/dashledge) <img align="bottom" height="13" src="https://badgen.net/github/stars/dgruhin-hrizn/dashledge?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/dgruhin-hrizn/dashledge?style=flat&label=" /> - Live widgets for the Mac desktop and the CORSAIR XENEON EDGE touchscreen.
-- [DeepL Rust](https://github.com/Piwqust/deepl-rust) <img align="bottom" height="13" src="https://badgen.net/github/stars/Piwqust/deepl-rust?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/Piwqust/deepl-rust?style=flat&label=" /> - An unofficial desktop client for DeepL that translates selected text, documents and screenshots with your own DeepL account.
+- [DeepL Rust](https://github.com/Piwqust/deepl-rust) <img align="bottom" height="13" src="https://badgen.net/github/stars/Piwqust/deepl-rust?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/Piwqust/deepl-rust?style=flat&label=" /> - An unofficial desktop client for DeepL that translates selected text, documents and screenshots with your own DeepL account. ![][MACOS]
 - [Diffity](https://github.com/nilbuild/diffity) <img align="bottom" height="13" src="https://badgen.net/github/stars/nilbuild/diffity?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/nilbuild/diffity?style=flat&label=" /> - A Mac app for GitHub-style code change review with Claude Code in the loop.
 - [Discky](https://github.com/discky-app/discky) <img align="bottom" height="13" src="https://badgen.net/github/stars/discky-app/discky?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/discky-app/discky?style=flat&label=" /> - A disk cleaner that identifies file ownership and cleans files through their associated apps.
 - [Donut Browser](https://github.com/donutbrowser/donutbrowser) <img align="bottom" height="13" src="https://badgen.net/github/stars/donutbrowser/donutbrowser?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/donutbrowser/donutbrowser?style=flat&label=" /> - A cross-platform browser for managing isolated profiles and accounts.
@@ -457,3 +467,7 @@ Made with [Contributors](https://github.com/jaywcjlove/github-action-contributor
 [![Creative Commons License](https://licensebuttons.net/l/by/4.0/88x31.png)](https://creativecommons.org/licenses/by/4.0/)
 
 This work is licensed under a [Creative Commons Attribution 4.0 International License](https://creativecommons.org/licenses/by/4.0/).
+
+[MACOS]: https://jaywcjlove.github.io/sb/ico/min-mac.svg "for macOS"
+[WINDOWS]: https://jaywcjlove.github.io/sb/ico/min-win.svg "for Windows"
+[LINUX]: https://jaywcjlove.github.io/sb/ico/min-linux.svg "for Linux"
