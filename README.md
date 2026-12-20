@@ -96,6 +96,7 @@ If no platform icons are displayed, it means the project supports all three plat
 - [Input Methods](#input-methods)
 - [Graphics & Design](#graphics--design)
 - [Video & Audio](#video--audio)
+- [Games](#games)
 - [AI & Machine Learning](#ai--machine-learning)
 
 <!--idoc:ignore:end-->
@@ -400,6 +401,10 @@ If no platform icons are displayed, it means the project supports all three plat
 - [Thoth](https://github.com/diasgarcia/thoth) <img align="bottom" height="13" src="https://badgen.net/github/stars/diasgarcia/thoth?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/diasgarcia/thoth?style=flat&label=" /> - A local-first Windows CLI and TUI call recorder with dual-track WASAPI capture, GPU Whisper transcription, ONNX speaker diarization, and Obsidian Markdown summaries via Ollama or OpenAI-compatible APIs.
 - [TypeAloud](https://github.com/hellotaotao/typealoud) <img align="bottom" height="13" src="https://badgen.net/github/stars/hellotaotao/typealoud?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/hellotaotao/typealoud?style=flat&label=" /> - Hold-to-talk dictation for macOS and Windows that transcribes on-device with Qwen3-ASR, including mixed Chinese and English.
 - [Zenith](https://github.com/tonieninja/zenith-player) <img align="bottom" height="13" src="https://badgen.net/github/stars/tonieninja/zenith-player?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/tonieninja/zenith-player?style=flat&label=" /> - Unofficial YouTube Music desktop player with synced lyrics, a 15-band EQ and offline downloads.
+
+## Games
+
+- [KChess](https://github.com/ketansingrole/KChess) <img align="bottom" height="13" src="https://badgen.net/github/stars/ketansingrole/KChess?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/ketansingrole/KChess?style=flat&label=" /> - A desktop chess app for Windows, macOS and Linux to play Stockfish or rated games on Lichess, review games with Stockfish, and train with Lichess puzzles.
 
 ## AI & Machine Learning
 

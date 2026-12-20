@@ -96,6 +96,7 @@
 - [输入法](#输入法)
 - [图形与设计](#图形与设计)
 - [视频与音频](#视频与音频)
+- [游戏](#游戏)
 - [AI 与机器学习](#ai-与机器学习)
 
 <!--idoc:ignore:end-->
@@ -391,6 +392,10 @@
 - [Thoth](https://github.com/diasgarcia/thoth) <img align="bottom" height="13" src="https://badgen.net/github/stars/diasgarcia/thoth?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/diasgarcia/thoth?style=flat&label=" /> - 本地优先的 Windows 终端通话录音工具，支持双轨 WASAPI 录制、GPU Whisper 转录、ONNX 说话人分离，以及通过 Ollama 或 OpenAI 兼容 API 生成 Obsidian Markdown 纪要。
 - [TypeAloud](https://github.com/hellotaotao/typealoud) <img align="bottom" height="13" src="https://badgen.net/github/stars/hellotaotao/typealoud?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/hellotaotao/typealoud?style=flat&label=" /> - 按住说话、松手出字的语音输入工具，支持 macOS 和 Windows，用 Qwen3-ASR 在本机转写，中英混说也能识别。
 - [Zenith](https://github.com/tonieninja/zenith-player) <img align="bottom" height="13" src="https://badgen.net/github/stars/tonieninja/zenith-player?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/tonieninja/zenith-player?style=flat&label=" /> - 非官方 YouTube Music 桌面播放器，支持同步歌词、15 段均衡器和离线下载。
+
+## 游戏
+
+- [KChess](https://github.com/ketansingrole/KChess) <img align="bottom" height="13" src="https://badgen.net/github/stars/ketansingrole/KChess?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/ketansingrole/KChess?style=flat&label=" /> - 适用于 Windows、macOS 和 Linux 的桌面国际象棋应用，可与 Stockfish 对弈或在 Lichess 上进行积分对局，用 Stockfish 复盘对局，并用 Lichess 谜题训练。
 
 ## AI 与机器学习
 
