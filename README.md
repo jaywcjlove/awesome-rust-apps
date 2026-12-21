@@ -291,6 +291,8 @@ If no platform icons are displayed, it means the project supports all three plat
 - [Bebok](https://github.com/henrykbrzoska/bebok) <img align="bottom" height="13" src="https://badgen.net/github/stars/henrykbrzoska/bebok?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/henrykbrzoska/bebok?style=flat&label=" /> - A local-first AI coding agent with a Rust engine and Tauri desktop app, supporting any LLM provider, MCP, sub-agents, and in-browser verification.
 - [Alcuin](https://github.com/yungSNAT/Alcuin) <img align="bottom" height="13" src="https://badgen.net/github/stars/yungSNAT/Alcuin?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/yungSNAT/Alcuin?style=flat&label=" /> - A CLI and MCP server that lets coding agents use ChatGPT as a code reviewer, keeping each answer as a durable session.
 - [BigSister](https://github.com/yungSNAT/BigSister) <img align="bottom" height="13" src="https://badgen.net/github/stars/yungSNAT/BigSister?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/yungSNAT/BigSister?style=flat&label=" /> - A command-line tool that shows where a coding agent's tokens go, from its own transcripts.
+- [nginr](https://github.com/svviitzerland/nginr) <img align="bottom" height="13" src="https://badgen.net/github/stars/svviitzerland/nginr?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/svviitzerland/nginr?style=flat&label=" /> - A web server and reverse proxy with automatic HTTPS, HTTP and TCP load balancing, a short config file and an importer for nginx configs.
+- [undo](https://github.com/itsundoable/undo-cli) <img align="bottom" height="13" src="https://badgen.net/github/stars/itsundoable/undo-cli?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/itsundoable/undo-cli?style=flat&label=" /> - Savepoints for code, databases and env files, so anything an AI coding agent changes can be rolled back with one command.
 
 ## Finance
 
@@ -406,6 +408,7 @@ If no platform icons are displayed, it means the project supports all three plat
 ## Games
 
 - [KChess](https://github.com/ketansingrole/KChess) <img align="bottom" height="13" src="https://badgen.net/github/stars/ketansingrole/KChess?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/ketansingrole/KChess?style=flat&label=" /> - A desktop chess app for Windows, macOS and Linux to play Stockfish or rated games on Lichess, review games with Stockfish, and train with Lichess puzzles.
+- [Cavaria](https://github.com/svviitzerland/Cavaria) <img align="bottom" height="13" src="https://badgen.net/github/stars/svviitzerland/Cavaria?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/svviitzerland/Cavaria?style=flat&label=" /> - A 2D sandbox colony game about mining into a mountain, for Windows, macOS and Linux, with multiplayer on a dedicated server.
 
 ## AI & Machine Learning
 

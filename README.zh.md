@@ -283,6 +283,8 @@
 - [Bebok](https://github.com/henrykbrzoska/bebok) <img align="bottom" height="13" src="https://badgen.net/github/stars/henrykbrzoska/bebok?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/henrykbrzoska/bebok?style=flat&label=" /> - 本地优先的 AI 编程智能体，基于 Rust 引擎和 Tauri 桌面应用，支持任意 LLM 提供商、MCP、子智能体编排及内置浏览器验证。
 - [Alcuin](https://github.com/yungSNAT/Alcuin) <img align="bottom" height="13" src="https://badgen.net/github/stars/yungSNAT/Alcuin?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/yungSNAT/Alcuin?style=flat&label=" /> - 让编程智能体把 ChatGPT 用作代码审查者的命令行工具和 MCP 服务器，每个回答都保存为持久会话。
 - [BigSister](https://github.com/yungSNAT/BigSister) <img align="bottom" height="13" src="https://badgen.net/github/stars/yungSNAT/BigSister?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/yungSNAT/BigSister?style=flat&label=" /> - 根据编程智能体自己的会话记录，显示其 token 用在哪里的命令行工具。
+- [nginr](https://github.com/svviitzerland/nginr) <img align="bottom" height="13" src="https://badgen.net/github/stars/svviitzerland/nginr?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/svviitzerland/nginr?style=flat&label=" /> - Web 服务器和反向代理，支持自动 HTTPS、HTTP 与 TCP 负载均衡，配置文件简短，并可导入 nginx 配置。
+- [undo](https://github.com/itsundoable/undo-cli) <img align="bottom" height="13" src="https://badgen.net/github/stars/itsundoable/undo-cli?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/itsundoable/undo-cli?style=flat&label=" /> - 为代码、数据库和 env 文件创建保存点，AI 编程智能体所做的任何更改都能用一条命令回滚。
 
 ## 财务
 
@@ -397,6 +399,7 @@
 ## 游戏
 
 - [KChess](https://github.com/ketansingrole/KChess) <img align="bottom" height="13" src="https://badgen.net/github/stars/ketansingrole/KChess?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/ketansingrole/KChess?style=flat&label=" /> - 适用于 Windows、macOS 和 Linux 的桌面国际象棋应用，可与 Stockfish 对弈或在 Lichess 上进行积分对局，用 Stockfish 复盘对局，并用 Lichess 谜题训练。
+- [Cavaria](https://github.com/svviitzerland/Cavaria) <img align="bottom" height="13" src="https://badgen.net/github/stars/svviitzerland/Cavaria?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/svviitzerland/Cavaria?style=flat&label=" /> - 一款在山体中挖矿的 2D 沙盒殖民游戏，支持 Windows、macOS 和 Linux，可通过专用服务器进行多人游戏。
 
 ## AI 与机器学习
 
