@@ -65,9 +65,19 @@
 [![Awesome Mac](https://jaywcjlove.github.io/sb/ico/awesome.svg)](https://github.com/jaywcjlove/awesome-mac)
 [![english](https://jaywcjlove.github.io/sb/lang/english.svg)](README.md)
 
-本列表收集使用 `Rust` 构建的开源应用和工具，涵盖跨平台桌面应用及其他实用项目。
+本列表收集使用 **`Rust`** 构建的开源应用和工具，涵盖跨平台桌面应用及其他实用项目。
 
-欢迎通过 PR 提交你的开源项目，我会在我的社交媒体账号 ([𝕏](https://x.com/jaywcjlove)) 上推荐你的应用。
+欢迎通过 PR 提交你的开源项目。对于收录的优秀项目，我也会通过我的社交媒体账号（[𝕏](https://x.com/jaywcjlove)）进行推荐。
+
+**平台图标说明**：平台图标显示在应用介绍之后，用于标识项目支持的操作系统：
+
+![][MACOS] 表示支持 **macOS**；\
+![][WINDOWS] 表示支持 **Windows**；\
+![][LINUX] 表示支持 **Linux**；\
+
+如果没有标注平台图标，表示项目支持 **macOS、Windows 和 Linux 三个平台**；如果只显示部分图标，则表示项目仅支持图标所标注的平台。
+
+**注意：**目前列表中的平台信息尚未逐一核实和标注，欢迎大家主动为项目补充对应的平台图标，让列表信息更加准确、完善。
 
 <!--idoc:ignore:start-->
 ## 目录
@@ -78,6 +88,7 @@
 - [数据库](#数据库)
 - [开发](#开发)
 - [财务](#财务)
+- [移动应用](#移动应用)
 - [笔记与写作](#笔记与写作)
 - [办公](#办公)
 - [效率](#效率)
@@ -85,6 +96,7 @@
 - [输入法](#输入法)
 - [图形与设计](#图形与设计)
 - [视频与音频](#视频与音频)
+- [游戏](#游戏)
 - [AI 与机器学习](#ai-与机器学习)
 
 <!--idoc:ignore:end-->
@@ -93,6 +105,7 @@
 
 - [404ME](https://github.com/DamienDrash/404me) <img align="bottom" height="13" src="https://badgen.net/github/stars/DamienDrash/404me?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/DamienDrash/404me?style=flat&label=" /> - 本地运行的桌面应用和命令行工具（alpha 阶段），依据 GDPR 向数据经纪商和人员搜索网站起草反对与删除请求，跟踪期限，并准备催告函和向数据保护机构的投诉。
 - [Another](https://github.com/Zfinix/another) <img align="bottom" height="13" src="https://badgen.net/github/stars/Zfinix/another?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/Zfinix/another?style=flat&label=" /> - 在 macOS 上投屏和控制 Android 手机，内置 MCP 服务供 AI 智能体操作。
+- [BoltTorrent](https://github.com/Piwqust/BoltTorrent) <img align="bottom" height="13" src="https://badgen.net/github/stars/Piwqust/BoltTorrent?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/Piwqust/BoltTorrent?style=flat&label=" /> - 适用于 Windows 和 macOS 的 BitTorrent 客户端，采用 Rust 引擎和 GPUI 界面，提供兼容 qBittorrent 的 Web API。 ![][MACOS] ![][WINDOWS]
 - [Browser Cookie Bridge](https://github.com/apoorvdarshan/browser-cookie-bridge) <img align="bottom" height="13" src="https://badgen.net/github/stars/apoorvdarshan/browser-cookie-bridge?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/apoorvdarshan/browser-cookie-bridge?style=flat&label=" /> - 本地浏览器配置迁移与 Codex 会话导入工具。
 - [Breathing Room](https://github.com/bucabay/breathing-room-app) <img align="bottom" height="13" src="https://badgen.net/github/stars/bucabay/breathing-room-app?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/bucabay/breathing-room-app?style=flat&label=" /> - macOS 磁盘空间分析、系统监控与安全清理工具。
 - [Clipsa](https://github.com/mordamax/clipsa) <img align="bottom" height="13" src="https://badgen.net/github/stars/mordamax/clipsa?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/mordamax/clipsa?style=flat&label=" /> - 跨平台隐私剪贴板管理工具，可搜索并重新使用复制过的内容。
@@ -111,6 +124,7 @@
 - [StoneSVN](https://github.com/firzen/StoneSVN) <img align="bottom" height="13" src="https://badgen.net/github/stars/firzen/StoneSVN?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/firzen/StoneSVN?style=flat&label=" /> - 跨平台 SVN 客户端，支持审阅变更与部分提交。
 - [Glim](https://github.com/NeoPanic/Glim) <img align="bottom" height="13" src="https://badgen.net/github/stars/NeoPanic/Glim?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/NeoPanic/Glim?style=flat&label=" /> - 开源多格式文件查看器，支持 Markdown、文档与数据预览及基础文本编辑。
 - [Dashledge](https://github.com/dgruhin-hrizn/dashledge) <img align="bottom" height="13" src="https://badgen.net/github/stars/dgruhin-hrizn/dashledge?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/dgruhin-hrizn/dashledge?style=flat&label=" /> - 适用于 Mac 桌面和 CORSAIR XENEON EDGE 触摸屏的实时小组件。
+- [DeepL Rust](https://github.com/Piwqust/deepl-rust) <img align="bottom" height="13" src="https://badgen.net/github/stars/Piwqust/deepl-rust?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/Piwqust/deepl-rust?style=flat&label=" /> - 非官方 DeepL 桌面客户端，使用你自己的 DeepL 账户翻译选中的文本、文档和截图。
 - [Diffity](https://github.com/nilbuild/diffity) <img align="bottom" height="13" src="https://badgen.net/github/stars/nilbuild/diffity?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/nilbuild/diffity?style=flat&label=" /> - Mac 代码变更审查工具，GitHub 风格界面，联动 Claude Code。
 - [Discky](https://github.com/discky-app/discky) <img align="bottom" height="13" src="https://badgen.net/github/stars/discky-app/discky?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/discky-app/discky?style=flat&label=" /> - 识别垃圾文件归属，并尽量通过所属应用进行清理的磁盘清理工具。
 - [Donut Browser](https://github.com/donutbrowser/donutbrowser) <img align="bottom" height="13" src="https://badgen.net/github/stars/donutbrowser/donutbrowser?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/donutbrowser/donutbrowser?style=flat&label=" /> - 跨平台多账号隔离浏览器，支持独立浏览器环境管理。
@@ -125,6 +139,7 @@
 - [derust](https://github.com/Kencho5/derust) <img align="bottom" height="13" src="https://badgen.net/github/stars/Kencho5/derust?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/Kencho5/derust?style=flat&label=" /> - macOS 系统清理工具，可清除垃圾文件并释放磁盘空间。
 - [Donut Browser](https://github.com/donutbrowser/donutbrowser) <img align="bottom" height="13" src="https://badgen.net/github/stars/donutbrowser/donutbrowser?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/donutbrowser/donutbrowser?style=flat&label=" /> - 反检测浏览器，每个配置文件都有独立的指纹、Cookie 和代理，无需账号，不收集遥测数据。
 - [Lap](https://github.com/julyx10/lap) <img align="bottom" height="13" src="https://badgen.net/github/stars/julyx10/lap?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/julyx10/lap?style=flat&label=" /> - 支持 AI 搜索的本地照片管理器，兼容 RAW 和视频。
+- [LeanRows](https://github.com/abooodbah/leanrows) <img align="bottom" height="13" src="https://badgen.net/github/stars/abooodbah/leanrows?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/abooodbah/leanrows?style=flat&label=" /> - 跨平台大型 CSV 文件查看器，无需将整个文件载入内存。
 - [Librium](https://github.com/Daloshka/Librium) <img align="bottom" height="13" src="https://badgen.net/github/stars/Daloshka/Librium?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/Daloshka/Librium?style=flat&label=" /> - 桌面 HTTP、HTTPS 与 WebSocket 检查工具，支持请求历史记录。
 - [LinkUnbound](https://github.com/rgdevment/LinkUnbound) <img align="bottom" height="13" src="https://badgen.net/github/stars/rgdevment/LinkUnbound?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/rgdevment/LinkUnbound?style=flat&label=" /> - 浏览器选择器，可按网站、应用或浏览器配置文件分配链接。
 - [Localix Terminal](https://github.com/localixai/localix-terminal) <img align="bottom" height="13" src="https://badgen.net/github/stars/localixai/localix-terminal?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/localixai/localix-terminal?style=flat&label=" /> - 面向 AI 编程的终端工作台，集成浏览器、项目看板与文件管理器。
@@ -133,6 +148,7 @@
 - [macpow](https://github.com/k06a/macpow) <img align="bottom" height="13" src="https://badgen.net/github/stars/k06a/macpow?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/k06a/macpow?style=flat&label=" /> - 实时监控 Apple Silicon Mac 的硬件功耗、温度及各进程能耗。
 - [MagicInput](https://github.com/betoxf/Magicinput) <img align="bottom" height="13" src="https://badgen.net/github/stars/betoxf/Magicinput?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/betoxf/Magicinput?style=flat&label=" /> - 跨平台键鼠共享工具，可用一套键盘和鼠标控制 Mac 与 Windows 电脑。
 - [MortisBox](https://github.com/emperorduck88/MortisBox) <img align="bottom" height="13" src="https://badgen.net/github/stars/emperorduck88/MortisBox?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/emperorduck88/MortisBox?style=flat&label=" /> - 跨平台离线桌面工具箱，整合多种常用小工具，无需账号且不收集数据。
+- [MyXterm](https://github.com/adramelech/MyXterm) <img align="bottom" height="13" src="https://badgen.net/github/stars/adramelech/MyXterm?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/adramelech/MyXterm?style=flat&label=" /> - 跨平台远程连接工作站，支持 SSH、SFTP、串口、RDP 和 VNC。
 - [SideX](https://github.com/Sidenai/sidex) <img align="bottom" height="13" src="https://badgen.net/github/stars/Sidenai/sidex?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/Sidenai/sidex?style=flat&label=" /> - 轻量、跨平台的 VS Code 替代编辑器。
 - [FluxDown](https://github.com/zerx-lab/FluxDown) <img align="bottom" height="13" src="https://badgen.net/github/stars/zerx-lab/FluxDown?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/zerx-lab/FluxDown?style=flat&label=" /> - 支持 HTTP、BT、ED2K 和流媒体的下载工具。
 - [Friction](https://github.com/Shabfom/friction)<img align="bottom" height="13" src="https://badgen.net/github/stars/Shabfom/friction?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/Shabfom/friction?style=flat&label=" /> - macOS 本地防火墙与 AI 智能体活动记录工具。
@@ -159,6 +175,7 @@
 - [Trinidad Head](https://github.com/nicedreamzapp/trinidad-head) <img align="bottom" height="13" src="https://badgen.net/github/stars/nicedreamzapp/trinidad-head?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/nicedreamzapp/trinidad-head?style=flat&label=" /> - 跨平台终端应用，采用霓虹玻璃窗设计并支持 AI 智能体。
 - [TunnelFlow](https://github.com/XRSec/TunnelFlow) <img align="bottom" height="13" src="https://badgen.net/github/stars/XRSec/TunnelFlow?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/XRSec/TunnelFlow?style=flat&label=" /> - 跨平台 SSH 隧道与端口转发管理工具。
 - [DayApp](https://github.com/faraz-35/dayapp) <img align="bottom" height="13" src="https://badgen.net/github/stars/faraz-35/dayapp?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/faraz-35/dayapp?style=flat&label=" /> - macOS 原生的今日待办清单，自动记录你的每个操作，让日志自己写完。
+- [WacOS](https://github.com/renzyxreal/WacOS) <img align="bottom" height="13" src="https://badgen.net/github/stars/renzyxreal/WacOS?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/renzyxreal/WacOS?style=flat&label=" /> - Windows 11 桌面美化与替换工具，打造 macOS 风格体验。 ![][WINDOWS]
 - [Whilo Trace](https://github.com/Whilo-Labs/whilo-trace) <img align="bottom" height="13" src="https://badgen.net/github/stars/Whilo-Labs/whilo-trace?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/Whilo-Labs/whilo-trace?style=flat&label=" /> - 网络诊断工具，用于追踪路由并监控延迟和丢包。
 - [Wu](https://github.com/farshed/wu) <img align="bottom" height="13" src="https://badgen.net/github/stars/farshed/wu?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/farshed/wu?style=flat&label=" /> - 快速轻量、专注核心编辑功能的原生代码编辑器。
 - [OpenIDEA](https://github.com/l0ng-ai/openidea) <img align="bottom" height="13" src="https://badgen.net/github/stars/l0ng-ai/openidea?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/l0ng-ai/openidea?style=flat&label=" /> - IntelliJ 风格的 IDE，用于编辑和管理代码项目。
@@ -224,17 +241,21 @@
 - [Panoply](https://github.com/anzal1/panoply) <img align="bottom" height="13" src="https://badgen.net/github/stars/anzal1/panoply?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/anzal1/panoply?style=flat&label=" /> - 在设备上运行的桌面应用，提供 PDF、图像、视频和音频工具，以及 OCR 和证件照。
 - [Fresher](https://github.com/AlexSergey/fresher) <img align="bottom" height="13" src="https://badgen.net/github/stars/AlexSergey/fresher?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/AlexSergey/fresher?style=flat&label=" /> - 面向开发者的 macOS 磁盘清理工具，Rust 内核，每个类别都标注风险等级，删除前需确认并移入废纸篓，无遥测。
 - [HadesHelm](https://github.com/yungSNAT/HadesHelm) <img align="bottom" height="13" src="https://badgen.net/github/stars/yungSNAT/HadesHelm?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/yungSNAT/HadesHelm?style=flat&label=" /> - 帮你准备依据澳大利亚《隐私法》向数据经纪商提出的请求，由你用自己的邮箱发送。
+- [vtop2](https://github.com/voquanghoa/vtop2) <img align="bottom" height="13" src="https://badgen.net/github/stars/voquanghoa/vtop2?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/voquanghoa/vtop2?style=flat&label=" /> - 终端里的图形化活动监视器，带有实时 CPU 和内存图表以及进程列表，是 vtop 的 Rust 重写版。
+- [dimlark](https://github.com/AndryRoby/dimlark) <img align="bottom" height="13" src="https://badgen.net/github/stars/AndryRoby/dimlark?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/AndryRoby/dimlark?style=flat&label=" /> - 小巧的原生 Windows 系统托盘应用，通过 DDC/CI 调节所有显示器的亮度，并带夜间模式。
 
 ## 通讯
 
-- [FinchGram](https://github.com/FinchGram/FinchGram) <img align="bottom" height="13" src="https://badgen.net/github/stars/FinchGram/FinchGram?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/FinchGram/FinchGram?style=flat&label=" /> - 非官方开源的 Telegram macOS 桌面客户端。
 - [Aster Mail](https://github.com/Aster-Privacy/Aster-Mail) <img align="bottom" height="13" src="https://badgen.net/github/stars/Aster-Privacy/Aster-Mail?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/Aster-Privacy/Aster-Mail?style=flat&label=" /> - 端到端加密的邮件客户端，支持桌面和网页，基于 Tauri 构建。
+- [FinchGram](https://github.com/FinchGram/FinchGram) <img align="bottom" height="13" src="https://badgen.net/github/stars/FinchGram/FinchGram?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/FinchGram/FinchGram?style=flat&label=" /> - 非官方开源的 Telegram macOS 桌面客户端。
+- [Nimbra](https://github.com/nimbra-mail/desktop) <img align="bottom" height="13" src="https://badgen.net/github/stars/nimbra-mail/desktop?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/nimbra-mail/desktop?style=flat&label=" /> - 跨平台邮件客户端，支持多账户统一收件箱与搜索。
 - [OpenWren](https://github.com/VinceGHER/openwren) <img align="bottom" height="13" src="https://badgen.net/github/stars/VinceGHER/openwren?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/VinceGHER/openwren?style=flat&label=" /> - 注重隐私的桌面邮件客户端，支持 Gmail 和 IMAP 账户。
 
 ## 云存储
 
 - [BucketBridge](https://github.com/anupshaw50/BucketBridge) <img align="bottom" height="13" src="https://badgen.net/github/stars/anupshaw50/BucketBridge?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/anupshaw50/BucketBridge?style=flat&label=" /> - 用于管理 Amazon S3 及兼容存储的桌面客户端，支持传输与同步。
 - [DriveCraft](https://github.com/fballiano/drivecraft) <img align="bottom" height="13" src="https://badgen.net/github/stars/fballiano/drivecraft?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/fballiano/drivecraft?style=flat&label=" /> - 跨平台云盘同步工具，支持多个云存储服务与本地文件夹同步。
+- [Vykar Backup](https://github.com/borgbase/vykar) <img align="bottom" height="13" src="https://badgen.net/github/stars/borgbase/vykar?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/borgbase/vykar?style=flat&label=" /> - 跨平台文件备份工具，支持压缩、去重与加密。
 
 ## 数据库
 
@@ -252,7 +273,10 @@
 - [Kagan](https://github.com/kagan-sh/kagan) <img align="bottom" height="13" src="https://badgen.net/github/stars/kagan-sh/kagan?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/kagan-sh/kagan?style=flat&label=" /> - 内置 AI 编程智能体、支持 AI 扩展插件的集成开发环境。
 - [Kiri](https://github.com/libracoder/kiri) <img align="bottom" height="13" src="https://badgen.net/github/stars/libracoder/kiri?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/libracoder/kiri?style=flat&label=" /> - 跨平台容器运行时，可运行 Docker 镜像并兼容 Docker CLI、Compose 和 buildx。
 - [Lokyr](https://github.com/sephiroth74/lokyr) <img align="bottom" height="13" src="https://badgen.net/github/stars/sephiroth74/lokyr?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/sephiroth74/lokyr?style=flat&label=" /> - 插件化的 macOS 终端模拟器，支持 AI 编程智能体。
+- [lpm](https://github.com/gug007/lpm) <img align="bottom" height="13" src="https://badgen.net/github/stars/gug007/lpm?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/gug007/lpm?style=flat&label=" /> - 在内置终端中并排运行项目的开发服务器和 AI 编程智能体，每个智能体使用独立的 git worktree 或项目副本。
 - [Muxflow](https://github.com/gal064/muxflow) <img align="bottom" height="13" src="https://badgen.net/github/stars/gal064/muxflow?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/gal064/muxflow?style=flat&label=" /> - 面向编程智能体的远程优先 tmux IDE，支持多主机及桌面和手机通知。
+- [PzzaCode](https://github.com/pzzaworks/pzza-code) <img align="bottom" height="13" src="https://badgen.net/github/stars/pzzaworks/pzza-code?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/pzzaworks/pzza-code?style=flat&label=" /> - 面向编程智能体的 macOS 网格终端管理器，在基于 tmux 的窗格中运行 shell 和智能体 CLI，可在本机或通过 SSH 在远程机器上使用。
+- [Tern](https://github.com/stencil-hq/tern) <img align="bottom" height="13" src="https://badgen.net/github/stars/stencil-hq/tern?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/stencil-hq/tern?style=flat&label=" /> - 跨平台终端工作空间，整合代码编辑、文件管理、Git、AI 编程助手与开发工具。
 - [TernaryCode](https://github.com/ilhamnadhif/ternarycode) <img align="bottom" height="13" src="https://badgen.net/github/stars/ilhamnadhif/ternarycode?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/ilhamnadhif/ternarycode?style=flat&label=" /> - 跨平台原生 Rust 工作区，可在同一窗口中运行多个 AI 编程智能体（Claude Code、Codex、OpenCode、Antigravity CLI），支持基于 Hook 的状态提醒与多账号自动故障转移。
 - [Verre](https://github.com/EveningStudy/verre) <img align="bottom" height="13" src="https://badgen.net/github/stars/EveningStudy/verre?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/EveningStudy/verre?style=flat&label=" /> - macOS 原生应用，可在一个窗口中统一管理多个 AI 编程助手。
 - [Wu](https://github.com/dstrml/wu) <img align="bottom" height="13" src="https://badgen.net/github/stars/dstrml/wu?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/dstrml/wu?style=flat&label=" /> - 轻量级原生代码编辑器，内置 AI 智能体。
@@ -260,6 +284,7 @@
 - [Bebok](https://github.com/henrykbrzoska/bebok) <img align="bottom" height="13" src="https://badgen.net/github/stars/henrykbrzoska/bebok?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/henrykbrzoska/bebok?style=flat&label=" /> - 本地优先的 AI 编程智能体，基于 Rust 引擎和 Tauri 桌面应用，支持任意 LLM 提供商、MCP、子智能体编排及内置浏览器验证。
 - [Alcuin](https://github.com/yungSNAT/Alcuin) <img align="bottom" height="13" src="https://badgen.net/github/stars/yungSNAT/Alcuin?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/yungSNAT/Alcuin?style=flat&label=" /> - 让编程智能体把 ChatGPT 用作代码审查者的命令行工具和 MCP 服务器，每个回答都保存为持久会话。
 - [BigSister](https://github.com/yungSNAT/BigSister) <img align="bottom" height="13" src="https://badgen.net/github/stars/yungSNAT/BigSister?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/yungSNAT/BigSister?style=flat&label=" /> - 根据编程智能体自己的会话记录，显示其 token 用在哪里的命令行工具。
+- [Universal Computer Use (UCU)](https://github.com/betoxf/universal-computer-use) <img align="bottom" height="13" src="https://badgen.net/github/stars/betoxf/universal-computer-use?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/betoxf/universal-computer-use?style=flat&label=" /> - macOS MCP 服务器，让编程智能体在后台读取、点击和输入 Mac 应用，不会移动鼠标指针或抢走焦点。
 
 ## 财务
 
@@ -267,6 +292,10 @@
 - [Hourmint](https://github.com/abdurrahmanriyad/hourmint) <img align="bottom" height="13" src="https://badgen.net/github/stars/abdurrahmanriyad/hourmint?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/abdurrahmanriyad/hourmint?style=flat&label=" /> - 原生 macOS 工时记录与客户计费应用。
 - [MythManDay](https://github.com/ljl8086/mythmanday) <img align="bottom" height="13" src="https://badgen.net/github/stars/ljl8086/mythmanday?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/ljl8086/mythmanday?style=flat&label=" /> - 本地优先的工时与计费平台，用于记录可审计的人日。
 - [Zielzeit](https://github.com/Mannafee/zielzeit-scalable-capital) <img align="bottom" height="13" src="https://badgen.net/github/stars/Mannafee/zielzeit-scalable-capital?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/Mannafee/zielzeit-scalable-capital?style=flat&label=" /> - macOS 菜单栏投资组合追踪工具，可预测 Scalable Capital 资产何时达到目标。
+
+## 移动应用
+
+- [Sidelight](https://github.com/second-light/sidelight) <img align="bottom" height="13" src="https://badgen.net/github/stars/second-light/sidelight?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/second-light/sidelight?style=flat&label=" /> - iOS 应用侧载管理工具，支持自动续签和更新。
 
 ## 笔记与写作
 
@@ -295,8 +324,10 @@
 - [kwant](https://github.com/alexsergivan/kwant) <img align="bottom" height="13" src="https://badgen.net/github/stars/alexsergivan/kwant?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/alexsergivan/kwant?style=flat&label=" /> - 可自行部署的 AI 智能体协作平台，将多个智能体组成自主工作的虚拟团队。
 - [MyAgents](https://github.com/hAcKlyc/MyAgents) <img align="bottom" height="13" src="https://badgen.net/github/stars/hAcKlyc/MyAgents?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/hAcKlyc/MyAgents?style=flat&label=" /> - 本地优先的多智能体协作与任务自动化工作台。
 - [RestGuard](https://github.com/HansTanzi/RestGuard) <img align="bottom" height="13" src="https://badgen.net/github/stars/HansTanzi/RestGuard?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/HansTanzi/RestGuard?style=flat&label=" /> - 跨平台休息提醒工具，可通过系统级遮罩强制休息。
+- [Rivet](https://github.com/rivetsoft/apps) <img align="bottom" height="13" src="https://badgen.net/github/stars/rivetsoft/apps?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/rivetsoft/apps?style=flat&label=" /> - Linux 桌面应用套件，包含文件管理器、代码编辑器、笔记应用和终端。 ![][LINUX]
 - [Stage Manager](https://github.com/eugene-tea/stage-manager) <img align="bottom" height="13" src="https://badgen.net/github/stars/eugene-tea/stage-manager?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/eugene-tea/stage-manager?style=flat&label=" /> - 仿照 Apple 台前调度并提供可选增强功能的 macOS 窗口管理应用。
 - [SuperBot](https://github.com/davidondrej/superbot) <img align="bottom" height="13" src="https://badgen.net/github/stars/davidondrej/superbot?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/davidondrej/superbot?style=flat&label=" /> - 自托管的 AI 智能体团队管理平台，每个智能体拥有独立对话和记忆。
+- [Tempro](https://github.com/Piwqust/tempro) <img align="bottom" height="13" src="https://badgen.net/github/stars/Piwqust/tempro?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/Piwqust/tempro?style=flat&label=" /> - 适用于 Windows 的自动时间追踪工具，按项目归类活动，数据保存在本地加密数据库中，并提供从单日到全年的报告。 ![][WINDOWS]
 
 ## 阅读与研究
 
@@ -304,6 +335,7 @@
 - [HistCite](https://github.com/yangnim21029/histcite-mac) <img align="bottom" height="13" src="https://badgen.net/github/stars/yangnim21029/histcite-mac?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/yangnim21029/histcite-mac?style=flat&label=" /> - macOS 文献计量分析工具，可视化 Web of Science 引用关系与研究脉络。
 - [LightRead 轻阅](https://github.com/yzfly/LightRead) <img align="bottom" height="13" src="https://badgen.net/github/stars/yzfly/LightRead?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/yzfly/LightRead?style=flat&label=" /> - 本地优先的电子书与论文阅读器，支持藏书管理、阅读进度和批注。
 - [Papr](https://github.com/l0ng-ai/papr) <img align="bottom" height="13" src="https://badgen.net/github/stars/l0ng-ai/papr?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/l0ng-ai/papr?style=flat&label=" /> - 原生 RSS 阅读器，提供命令行工具供 AI 助手阅读、搜索和整理订阅源。
+- [Sip · 细品](https://github.com/joeseesun/sip) <img align="bottom" height="13" src="https://badgen.net/github/stars/joeseesun/sip?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/joeseesun/sip?style=flat&label=" /> - 整合文章、订阅源、播客、视频、PDF 与电子书的 AI 阅读和知识管理应用。
 
 ## 输入法
 
@@ -346,6 +378,7 @@
 - [Sayglyph](https://github.com/DamienDrash/sayglyph) <img align="bottom" height="13" src="https://badgen.net/github/stars/DamienDrash/sayglyph?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/DamienDrash/sayglyph?style=flat&label=" /> - 适用于 macOS、Windows 和 Linux 的本地按住说话听写工具，使用 Whisper 和本地大语言模型，附带命令行工具和 MCP 服务器。
 - [SlimeTT](https://github.com/MarkymarkLee/SlimeTT) <img align="bottom" height="13" src="https://badgen.net/github/stars/MarkymarkLee/SlimeTT?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/MarkymarkLee/SlimeTT?style=flat&label=" /> - 在本机运行的实时语音听写工具，支持繁体中文与英文同句混说，粘贴前可编辑。
 - [Sonora](https://github.com/sonorahq/gpui) <img align="bottom" height="13" src="https://badgen.net/github/stars/sonorahq/gpui?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/sonorahq/gpui?style=flat&label=" /> - 支持 Spotify 和 YouTube Music 的音乐播放器。
+- [sonora-tui](https://github.com/ColinTenaguillo/sonora-tui) <img align="bottom" height="13" src="https://badgen.net/github/stars/ColinTenaguillo/sonora-tui?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/ColinTenaguillo/sonora-tui?style=flat&label=" /> - 终端音乐播放器，支持 TIDAL、Spotify、Apple Music、Deezer、SoundCloud、YouTube Music、Subsonic/Navidrome、Jellyfin、Plex 和本地文件。
 - [Soufflé](https://github.com/damione1/souffle) <img align="bottom" height="13" src="https://badgen.net/github/stars/damione1/souffle?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/damione1/souffle?style=flat&label=" /> - 本地听写与会议转录工具，支持说话人分离和 AI 摘要。
 - [mimi](https://github.com/yuxino/mimi) <img align="bottom" height="13" src="https://badgen.net/github/stars/yuxino/mimi?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/yuxino/mimi?style=flat&label=" /> - 支持 macOS 和 Windows 的系统音频实时字幕与翻译工具，适用于视频、会议和游戏。
 - [SpeakoFlow](https://github.com/AbhishekBarali/SpeakoFlow) <img align="bottom" height="13" src="https://badgen.net/github/stars/AbhishekBarali/SpeakoFlow?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/AbhishekBarali/SpeakoFlow?style=flat&label=" /> - 跨平台语音听写与 AI 助手，支持本地会议转录。
@@ -359,8 +392,14 @@
 - [Digisensus Recorder](https://github.com/Digisensus/digisensus-recorder) <img align="bottom" height="13" src="https://badgen.net/github/stars/Digisensus/digisensus-recorder?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/Digisensus/digisensus-recorder?style=flat&label=" /> - 免费的 macOS 通话录音与 AI 会议纪要工具，无需机器人入会。
 - [MovieBox-TUI](https://github.com/mesamirh/MovieBox-Tui) <img align="bottom" height="13" src="https://badgen.net/github/stars/mesamirh/MovieBox-Tui?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/mesamirh/MovieBox-Tui?style=flat&label=" /> - 终端界面，查找、下载并播放电影、剧集与直播电视。
 - [Voltip](https://github.com/sunerpy/voltip) <img align="bottom" height="13" src="https://badgen.net/github/stars/sunerpy/voltip?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/sunerpy/voltip?style=flat&label=" /> - 按住说话的语音输入工具，支持 Windows、macOS、Linux 和 Android，可本地或云端识别并用 AI 润色。
+- [Thoth](https://github.com/diasgarcia/thoth) <img align="bottom" height="13" src="https://badgen.net/github/stars/diasgarcia/thoth?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/diasgarcia/thoth?style=flat&label=" /> - 本地优先的 Windows 终端通话录音工具，支持双轨 WASAPI 录制、GPU Whisper 转录、ONNX 说话人分离，以及通过 Ollama 或 OpenAI 兼容 API 生成 Obsidian Markdown 纪要。
 - [TypeAloud](https://github.com/hellotaotao/typealoud) <img align="bottom" height="13" src="https://badgen.net/github/stars/hellotaotao/typealoud?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/hellotaotao/typealoud?style=flat&label=" /> - 按住说话、松手出字的语音输入工具，支持 macOS 和 Windows，用 Qwen3-ASR 在本机转写，中英混说也能识别。
 - [Zenith](https://github.com/tonieninja/zenith-player) <img align="bottom" height="13" src="https://badgen.net/github/stars/tonieninja/zenith-player?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/tonieninja/zenith-player?style=flat&label=" /> - 非官方 YouTube Music 桌面播放器，支持同步歌词、15 段均衡器和离线下载。
+- [ZeroLog Native Music Player](https://github.com/ZerologCH/native-music-player) <img align="bottom" height="13" src="https://badgen.net/github/stars/ZerologCH/native-music-player?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/ZerologCH/native-music-player?style=flat&label=" /> - 支持 Windows、Linux 和 Android 的原生音乐播放器，支持 Spotify、YouTube Music 歌单、本地音频播放与 10 段均衡器。
+
+## 游戏
+
+- [KChess](https://github.com/ketansingrole/KChess) <img align="bottom" height="13" src="https://badgen.net/github/stars/ketansingrole/KChess?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/ketansingrole/KChess?style=flat&label=" /> - 适用于 Windows、macOS 和 Linux 的桌面国际象棋应用，可与 Stockfish 对弈或在 Lichess 上进行积分对局，用 Stockfish 复盘对局，并用 Lichess 谜题训练。
 
 ## AI 与机器学习
 
@@ -371,6 +410,7 @@
 - [Even](https://github.com/evenworkspace/even) <img align="bottom" height="13" src="https://badgen.net/github/stars/evenworkspace/even?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/evenworkspace/even?style=flat&label=" /> - 面向用户与 AI 智能体的跨平台桌面工作环境，集成终端和浏览器。
 - [Kitter](https://github.com/what1f/kitter) <img align="bottom" height="13" src="https://badgen.net/github/stars/what1f/kitter?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/what1f/kitter?style=flat&label=" /> - 轻量的 AI Skill 管理工具。
 - [Krill](https://github.com/craftowen/krill) <img align="bottom" height="13" src="https://badgen.net/github/stars/craftowen/krill?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/craftowen/krill?style=flat&label=" /> - 在隔离的 Git worktree 中并行运行多个 AI 编程代理，并保持会话持久化。
+- [kwant](https://github.com/alexsergivan/kwant) <img align="bottom" height="13" src="https://badgen.net/github/stars/alexsergivan/kwant?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/alexsergivan/kwant?style=flat&label=" /> - 单个 Rust 二进制（内置 SQLite）的自托管 AI 机器人团队：机器人之间可交接任务、按计划运行例程，并在执行有风险的步骤前先征求确认。
 - [littleguys](https://github.com/herval/littleguys) <img align="bottom" height="13" src="https://badgen.net/github/stars/herval/littleguys?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/herval/littleguys?style=flat&label=" /> - 免费开源的 Mac 应用，以类似 WhatsApp 的方式与你的 AI 智能体聊天。
 - [Llama](https://github.com/ggml-org/Llama-macOS) <img align="bottom" height="13" src="https://badgen.net/github/stars/ggml-org/Llama-macOS?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/ggml-org/Llama-macOS?style=flat&label=" /> - macOS 本地 AI 模型管理工具，提供 API 服务。
 - [Llamaport](https://github.com/smkamranqadri/llamaport) <img align="bottom" height="13" src="https://badgen.net/github/stars/smkamranqadri/llamaport?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/smkamranqadri/llamaport?style=flat&label=" /> - macOS 本地 GGUF 模型下载与运行工具。
@@ -388,6 +428,7 @@
 - [Hyperconsciousness](https://github.com/louis030195/hyperconsciousness) <img align="bottom" height="13" src="https://badgen.net/github/stars/louis030195/hyperconsciousness?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/louis030195/hyperconsciousness?style=flat&label=" /> - 开发者 Alpha 阶段的加密、仅追加式智能体记忆存储，提供 Rust CLI 和 MCP 服务器，通过限定范围且有时效的授权控制访问。
 - [Higgs](https://github.com/panbanda/higgs) <img align="bottom" height="13" src="https://badgen.net/github/stars/panbanda/higgs?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/panbanda/higgs?style=flat&label=" /> - 本地 MLX 模型服务，支持兼容 API 和多提供商路由。
 - [Ferrox](https://github.com/antonellof/ferrox) <img align="bottom" height="13" src="https://badgen.net/github/stars/antonellof/ferrox?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/antonellof/ferrox?style=flat&label=" /> - llama.cpp 的原生推理引擎替代方案。
+- [Fidget](https://github.com/omesser/fidget) <img align="bottom" height="13" src="https://badgen.net/github/stars/omesser/fidget?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/omesser/fidget?style=flat&label=" /> - 可连接 AI 智能体协助电脑工作的桌面宠物，也能作为互动游戏玩耍。
 - [Waku](https://github.com/egoist/waku) <img align="bottom" height="13" src="https://badgen.net/github/stars/egoist/waku?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/egoist/waku?style=flat&label=" /> - 用于统一管理多款 AI 编码 Agent CLI 的高性能原生桌面客户端。
 - [DSH Studio](https://github.com/Moresyl/dsh-studio) <img align="bottom" height="13" src="https://badgen.net/github/stars/Moresyl/dsh-studio?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/Moresyl/dsh-studio?style=flat&label=" /> - 用于使用 DeepSeek 的跨平台桌面应用。
 - [Evir](https://github.com/z-Zihan/Evir) <img align="bottom" height="13" src="https://badgen.net/github/stars/z-Zihan/Evir?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/z-Zihan/Evir?style=flat&label=" /> - 本地优先的桌面 AI 智能体，可直接操作本地项目，步骤可见并支持回滚。
@@ -421,6 +462,7 @@
 - [Zeron](https://github.com/zeronsh/zeron) <img align="bottom" height="13" src="https://badgen.net/github/stars/zeronsh/zeron?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/zeronsh/zeron?style=flat&label=" /> - 本地管理多种编程智能体的控制平台，支持多设备同步。
 - [OneBrain Rooms](https://github.com/0xTaoZ/onebrain-rooms) <img align="bottom" height="13" src="https://badgen.net/github/stars/0xTaoZ/onebrain-rooms?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/0xTaoZ/onebrain-rooms?style=flat&label=" /> - 本地优先的 macOS 多编程智能体协作工作台，支持 Claude Code、Codex 与 Gemini 共享 Git Markdown 记忆并跨模型互审。
 - [JoeBro Desktop](https://github.com/joexk1/JoeBro-Desktop) <img align="bottom" height="13" src="https://badgen.net/github/stars/joexk1/JoeBro-Desktop?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/joexk1/JoeBro-Desktop?style=flat&label=" /> - 适用于 Windows 和 Linux 的本地优先 AI 智能体工作区，支持编程智能体与本地模型，共享记忆，无需账号。
+- [TrayHawk](https://github.com/AndryRoby/trayhawk) <img align="bottom" height="13" src="https://badgen.net/github/stars/AndryRoby/trayhawk?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/AndryRoby/trayhawk?style=flat&label=" /> - 小巧的原生 Windows 应用，实时查看你所有的 Claude Code 会话和账号。
 
 ## 贡献者
 
@@ -437,3 +479,7 @@
 [![Creative Commons License](https://licensebuttons.net/l/by/4.0/88x31.png)](https://creativecommons.org/licenses/by/4.0/)
 
 This work is licensed under a [Creative Commons Attribution 4.0 International License](https://creativecommons.org/licenses/by/4.0/).
+
+[MACOS]: https://jaywcjlove.github.io/sb/ico/min-mac.svg "for macOS"
+[WINDOWS]: https://jaywcjlove.github.io/sb/ico/min-win.svg "for Windows"
+[LINUX]: https://jaywcjlove.github.io/sb/ico/min-linux.svg "for Linux"
