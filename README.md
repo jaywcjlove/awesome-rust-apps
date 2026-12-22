@@ -342,6 +342,7 @@ If no platform icons are displayed, it means the project supports all three plat
 - [HistCite](https://github.com/yangnim21029/histcite-mac) <img align="bottom" height="13" src="https://badgen.net/github/stars/yangnim21029/histcite-mac?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/yangnim21029/histcite-mac?style=flat&label=" /> - A macOS app for mapping Web of Science citations and research trends.
 - [LightRead 轻阅](https://github.com/yzfly/LightRead) <img align="bottom" height="13" src="https://badgen.net/github/stars/yzfly/LightRead?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/yzfly/LightRead?style=flat&label=" /> - A local-first ebook and paper reader with library management, reading progress, and annotations.
 - [Papr](https://github.com/l0ng-ai/papr) <img align="bottom" height="13" src="https://badgen.net/github/stars/l0ng-ai/papr?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/l0ng-ai/papr?style=flat&label=" /> - A native RSS reader with a CLI for AI agents to read, search, and triage feeds.
+- [Sip · 细品](https://github.com/joeseesun/sip) <img align="bottom" height="13" src="https://badgen.net/github/stars/joeseesun/sip?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/joeseesun/sip?style=flat&label=" /> - An AI reading and knowledge management app for articles, feeds, podcasts, videos, PDFs, and ebooks.
 
 ## Input Methods
 
