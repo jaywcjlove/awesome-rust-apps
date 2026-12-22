@@ -268,6 +268,7 @@
 
 ## 开发
 
+- [Ferris IDEA](https://github.com/DamienDrash/ferris-idea) <img align="bottom" height="13" src="https://badgen.net/github/stars/DamienDrash/ferris-idea?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/DamienDrash/ferris-idea?style=flat&label=" /> - 基于 GPUI 的 IntelliJ 风格 IDE，内置调试器、Git 和 SQL 客户端，并通过 MCP 服务器让 AI 智能体直接使用 IDE 自身的工具。提供已签名的 macOS（Apple 芯片）版本和 Linux 安装包。
 - [FluxCode](https://github.com/MuaraAI/FluxCode) <img align="bottom" height="13" src="https://badgen.net/github/stars/MuaraAI/FluxCode?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/MuaraAI/FluxCode?style=flat&label=" /> - 跨平台 AI 代码编辑器，集成智能体、终端与 Git 工具。
 - [GitHalo](https://github.com/chobitsX/githalo) <img align="bottom" height="13" src="https://badgen.net/github/stars/chobitsX/githalo?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/chobitsX/githalo?style=flat&label=" /> - 桌面 Git 客户端，支持多仓库管理、提交、分支与差异查看。
 - [Kagan](https://github.com/kagan-sh/kagan) <img align="bottom" height="13" src="https://badgen.net/github/stars/kagan-sh/kagan?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/kagan-sh/kagan?style=flat&label=" /> - 内置 AI 编程智能体、支持 AI 扩展插件的集成开发环境。
