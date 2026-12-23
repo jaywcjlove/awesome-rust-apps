@@ -269,6 +269,7 @@
 
 ## 开发
 
+- [Condr](https://github.com/condrdev/condr) <img align="bottom" height="13" src="https://badgen.net/github/stars/condrdev/condr?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/condrdev/condr?style=flat&label=" /> - 用于运行和管理多个 AI 编程智能体的跨平台终端工作区。
 - [FluxCode](https://github.com/MuaraAI/FluxCode) <img align="bottom" height="13" src="https://badgen.net/github/stars/MuaraAI/FluxCode?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/MuaraAI/FluxCode?style=flat&label=" /> - 跨平台 AI 代码编辑器，集成智能体、终端与 Git 工具。
 - [GitHalo](https://github.com/chobitsX/githalo) <img align="bottom" height="13" src="https://badgen.net/github/stars/chobitsX/githalo?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/chobitsX/githalo?style=flat&label=" /> - 桌面 Git 客户端，支持多仓库管理、提交、分支与差异查看。
 - [Kagan](https://github.com/kagan-sh/kagan) <img align="bottom" height="13" src="https://badgen.net/github/stars/kagan-sh/kagan?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/kagan-sh/kagan?style=flat&label=" /> - 内置 AI 编程智能体、支持 AI 扩展插件的集成开发环境。
