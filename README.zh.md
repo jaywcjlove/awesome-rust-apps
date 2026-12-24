@@ -255,6 +255,7 @@
 ## 云存储
 
 - [BucketBridge](https://github.com/anupshaw50/BucketBridge) <img align="bottom" height="13" src="https://badgen.net/github/stars/anupshaw50/BucketBridge?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/anupshaw50/BucketBridge?style=flat&label=" /> - 用于管理 Amazon S3 及兼容存储的桌面客户端，支持传输与同步。
+- [CryptoUpload](https://github.com/cryptoupload/CryptoUpload) <img align="bottom" height="13" src="https://badgen.net/github/stars/cryptoupload/CryptoUpload?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/cryptoupload/CryptoUpload?style=flat&label=" /> - 面向 S3、SFTP 和 WebDAV 存储的加密备份与虚拟磁盘，文件在上传前先在本机加密。公开测试版，尚未经过独立审计。 ![][WINDOWS] ![][LINUX]
 - [DriveCraft](https://github.com/fballiano/drivecraft) <img align="bottom" height="13" src="https://badgen.net/github/stars/fballiano/drivecraft?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/fballiano/drivecraft?style=flat&label=" /> - 跨平台云盘同步工具，支持多个云存储服务与本地文件夹同步。
 - [Vykar Backup](https://github.com/borgbase/vykar) <img align="bottom" height="13" src="https://badgen.net/github/stars/borgbase/vykar?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/borgbase/vykar?style=flat&label=" /> - 跨平台文件备份工具，支持压缩、去重与加密。
 
