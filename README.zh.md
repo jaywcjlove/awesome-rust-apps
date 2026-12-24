@@ -256,6 +256,7 @@
 
 - [BucketBridge](https://github.com/anupshaw50/BucketBridge) <img align="bottom" height="13" src="https://badgen.net/github/stars/anupshaw50/BucketBridge?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/anupshaw50/BucketBridge?style=flat&label=" /> - 用于管理 Amazon S3 及兼容存储的桌面客户端，支持传输与同步。
 - [DriveCraft](https://github.com/fballiano/drivecraft) <img align="bottom" height="13" src="https://badgen.net/github/stars/fballiano/drivecraft?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/fballiano/drivecraft?style=flat&label=" /> - 跨平台云盘同步工具，支持多个云存储服务与本地文件夹同步。
+- [Faro](https://github.com/jhd3197/Faro) <img align="bottom" height="13" src="https://badgen.net/github/stars/jhd3197/Faro?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/jhd3197/Faro?style=flat&label=" /> - 跨平台文件管理器和 SSH 终端，支持 SFTP、FTP、S3、WebDAV 和云盘。
 - [Vykar Backup](https://github.com/borgbase/vykar) <img align="bottom" height="13" src="https://badgen.net/github/stars/borgbase/vykar?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/borgbase/vykar?style=flat&label=" /> - 跨平台文件备份工具，支持压缩、去重与加密。
 
 ## 数据库
