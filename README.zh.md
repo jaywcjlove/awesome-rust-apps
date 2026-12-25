@@ -88,6 +88,7 @@
 - [数据库](#数据库)
 - [开发](#开发)
 - [编辑器](#编辑器)
+- [Git](#git)
 - [财务](#财务)
 - [移动应用](#移动应用)
 - [笔记与写作](#笔记与写作)
@@ -120,8 +121,6 @@
 - [Shuffle](https://github.com/WizenPainter/shuffle) <img align="bottom" height="13" src="https://badgen.net/github/stars/WizenPainter/shuffle?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/WizenPainter/shuffle?style=flat&label=" /> - GPU 加速的文件管理器，Finder 的替代品。
 - [Look](https://github.com/kunkka19xx/look) <img align="bottom" height="13" src="https://badgen.net/github/stars/kunkka19xx/look?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/kunkka19xx/look?style=flat&label=" /> - 键盘优先的桌面启动器，支持离线搜索。
 - [ghostty-designer](https://github.com/reemus-dev/ghostty-designer) <img align="bottom" height="13" src="https://badgen.net/github/stars/reemus-dev/ghostty-designer?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/reemus-dev/ghostty-designer?style=flat&label=" /> - Ghostty 配置可视化编辑器，支持终端实时预览和差异审阅。
-- [Git Agent](https://github.com/adoin/git-Agent) <img align="bottom" height="13" src="https://badgen.net/github/stars/adoin/git-Agent?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/adoin/git-Agent?style=flat&label=" /> - 跨平台原生 Git 客户端。
-- [GitScry](https://github.com/WodenJay/GitScry) <img align="bottom" height="13" src="https://badgen.net/github/stars/WodenJay/GitScry?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/WodenJay/GitScry?style=flat&label=" /> - 将本地 Git 历史变成可检索的代码库演进记忆。
 - [Glim](https://github.com/glimapp/glim) <img align="bottom" height="13" src="https://badgen.net/github/stars/glimapp/glim?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/glimapp/glim?style=flat&label=" /> - 免费开源的 macOS 文件查看器，支持多格式预览和基础文本编辑。
 - [JET.Pilot](https://github.com/unxsist/jet-pilot) <img align="bottom" height="13" src="https://badgen.net/github/stars/unxsist/jet-pilot?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/unxsist/jet-pilot?style=flat&label=" /> - 原生 Kubernetes 桌面客户端，集中管理集群与云账户。
 - [StoneSVN](https://github.com/firzen/StoneSVN) <img align="bottom" height="13" src="https://badgen.net/github/stars/firzen/StoneSVN?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/firzen/StoneSVN?style=flat&label=" /> - 跨平台 SVN 客户端，支持审阅变更与部分提交。
@@ -276,7 +275,6 @@
 - [CodeNomad](https://github.com/NeuralNomadsAI/CodeNomad) <img align="bottom" height="13" src="https://badgen.net/github/stars/NeuralNomadsAI/CodeNomad?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/NeuralNomadsAI/CodeNomad?style=flat&label=" /> - 基于 Rust 和 Rune 构建的原生 OpenCode 客户端，支持在独立的 Git 工作树中运行多个智能体、查看代码差异，并通过已配对的手机审批权限请求。
 - [Condr](https://github.com/condrdev/condr) <img align="bottom" height="13" src="https://badgen.net/github/stars/condrdev/condr?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/condrdev/condr?style=flat&label=" /> - 用于运行和管理多个 AI 编程智能体的跨平台终端工作区。
 - [Ferris IDEA](https://github.com/DamienDrash/ferris-idea) <img align="bottom" height="13" src="https://badgen.net/github/stars/DamienDrash/ferris-idea?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/DamienDrash/ferris-idea?style=flat&label=" /> - 基于 GPUI 的 IntelliJ 风格 IDE，内置调试器、Git 和 SQL 客户端，并通过 MCP 服务器让 AI 智能体直接使用 IDE 自身的工具。提供已签名的 macOS（Apple 芯片）版本和 Linux 安装包。
-- [GitHalo](https://github.com/chobitsX/githalo) <img align="bottom" height="13" src="https://badgen.net/github/stars/chobitsX/githalo?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/chobitsX/githalo?style=flat&label=" /> - 桌面 Git 客户端，支持多仓库管理、提交、分支与差异查看。
 - [Kagan](https://github.com/kagan-sh/kagan) <img align="bottom" height="13" src="https://badgen.net/github/stars/kagan-sh/kagan?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/kagan-sh/kagan?style=flat&label=" /> - 内置 AI 编程智能体、支持 AI 扩展插件的集成开发环境。
 - [Kiri](https://github.com/libracoder/kiri) <img align="bottom" height="13" src="https://badgen.net/github/stars/libracoder/kiri?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/libracoder/kiri?style=flat&label=" /> - 跨平台容器运行时，可运行 Docker 镜像并兼容 Docker CLI、Compose 和 buildx。
 - [Lokyr](https://github.com/sephiroth74/lokyr) <img align="bottom" height="13" src="https://badgen.net/github/stars/sephiroth74/lokyr?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/sephiroth74/lokyr?style=flat&label=" /> - 插件化的 macOS 终端模拟器，支持 AI 编程智能体。
@@ -303,6 +301,13 @@
 - [Wu](https://github.com/dstrml/wu) <img align="bottom" height="13" src="https://badgen.net/github/stars/dstrml/wu?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/dstrml/wu?style=flat&label=" /> - 轻量级原生代码编辑器，内置 AI 智能体。
 - [Wu](https://github.com/farshed/wu) <img align="bottom" height="13" src="https://badgen.net/github/stars/farshed/wu?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/farshed/wu?style=flat&label=" /> - 快速轻量、专注核心编辑功能的原生代码编辑器。
 - [Zed](https://github.com/zed-industries/zed) <img align="bottom" height="13" src="https://badgen.net/github/stars/zed-industries/zed?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/zed-industries/zed?style=flat&label=" /> - 高性能、支持多人协作的代码编辑器。
+
+## Git
+
+- [Git Agent](https://github.com/adoin/git-Agent) <img align="bottom" height="13" src="https://badgen.net/github/stars/adoin/git-Agent?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/adoin/git-Agent?style=flat&label=" /> - 跨平台原生 Git 客户端。
+- [GitHalo](https://github.com/chobitsX/githalo) <img align="bottom" height="13" src="https://badgen.net/github/stars/chobitsX/githalo?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/chobitsX/githalo?style=flat&label=" /> - 桌面 Git 客户端，支持多仓库管理、提交、分支与差异查看。
+- [GitScry](https://github.com/WodenJay/GitScry) <img align="bottom" height="13" src="https://badgen.net/github/stars/WodenJay/GitScry?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/WodenJay/GitScry?style=flat&label=" /> - 将本地 Git 历史变成可检索的代码库演进记忆。
+- [kibotos](https://github.com/adarshba/kibotos) <img align="bottom" height="13" src="https://badgen.net/github/stars/adarshba/kibotos?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/adarshba/kibotos?style=flat&label=" /> - 自托管 Git 代码托管平台，支持拉取请求、持续集成和 Webhook。
 
 ## 财务
 
