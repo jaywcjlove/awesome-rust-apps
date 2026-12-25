@@ -433,6 +433,7 @@ If no platform icons are displayed, it means the project supports all three plat
 
 ## Games
 
+- [GIN TONIC AMERICA](https://github.com/ardu01/gin-tonic-america) <img align="bottom" height="13" src="https://badgen.net/github/stars/ardu01/gin-tonic-america?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/ardu01/gin-tonic-america?style=flat&label=" /> - Windows launcher and runtime for playing your own copy of an Xbox Series title, tuned for 12 GB graphics cards. ![][WINDOWS]
 - [KChess](https://github.com/ketansingrole/KChess) <img align="bottom" height="13" src="https://badgen.net/github/stars/ketansingrole/KChess?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/ketansingrole/KChess?style=flat&label=" /> - A desktop chess app for Windows, macOS and Linux to play Stockfish or rated games on Lichess, review games with Stockfish, and train with Lichess puzzles.
 - [LeanFPS](https://github.com/Jamailar/leanfps) <img align="bottom" height="13" src="https://badgen.net/github/stars/Jamailar/leanfps?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/Jamailar/leanfps?style=flat&label=" /> - Windows utility that uses ETW to compare game frame times, 1% lows and clusters of slow frames across runs. ![][WINDOWS]
 
