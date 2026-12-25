@@ -338,6 +338,7 @@ If no platform icons are displayed, it means the project supports all three plat
 ## Office
 
 - [GlideDeck](https://github.com/nirlotan/GlideDeck) <img align="bottom" height="13" src="https://badgen.net/github/stars/nirlotan/GlideDeck?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/nirlotan/GlideDeck?style=flat&label=" /> - An app for zoomable, infinite-canvas presentations with PowerPoint support.
+- [Calx](https://github.com/Flick404/calx) <img align="bottom" height="13" src="https://badgen.net/github/stars/Flick404/calx?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/Flick404/calx?style=flat&label=" /> - A spreadsheet with its own calculation engine (385 functions, `.xlsx` in and out) as a desktop app, a web app and a CLI; its code was written by an AI coding agent.
 
 ## Productivity
 
