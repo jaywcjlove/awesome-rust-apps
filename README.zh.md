@@ -243,6 +243,7 @@
 - [HadesHelm](https://github.com/yungSNAT/HadesHelm) <img align="bottom" height="13" src="https://badgen.net/github/stars/yungSNAT/HadesHelm?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/yungSNAT/HadesHelm?style=flat&label=" /> - 帮你准备依据澳大利亚《隐私法》向数据经纪商提出的请求，由你用自己的邮箱发送。
 - [vtop2](https://github.com/voquanghoa/vtop2) <img align="bottom" height="13" src="https://badgen.net/github/stars/voquanghoa/vtop2?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/voquanghoa/vtop2?style=flat&label=" /> - 终端里的图形化活动监视器，带有实时 CPU 和内存图表以及进程列表，是 vtop 的 Rust 重写版。
 - [dimlark](https://github.com/AndryRoby/dimlark) <img align="bottom" height="13" src="https://badgen.net/github/stars/AndryRoby/dimlark?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/AndryRoby/dimlark?style=flat&label=" /> - 小巧的原生 Windows 系统托盘应用，通过 DDC/CI 调节所有显示器的亮度，并带夜间模式。
+- [Strait](https://github.com/daniad6/strait) <img align="bottom" height="13" src="https://badgen.net/github/stars/daniad6/strait?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/daniad6/strait?style=flat&label=" /> - 点对点共享家庭网络，让信任的朋友直接使用，无需服务器或中继。
 
 ## 通讯
 
