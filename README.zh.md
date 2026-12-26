@@ -331,6 +331,7 @@
 
 ## 移动应用
 
+- [Flick Wallet](https://github.com/xianwen/flickwallet) <img align="bottom" height="13" src="https://badgen.net/github/stars/xianwen/flickwallet?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/xianwen/flickwallet?style=flat&label=" /> - 仅支持 Android 的自托管钱包，Kotlin 界面通过 UniFFI 调用 Rust 核心。
 - [Sidelight](https://github.com/second-light/sidelight) <img align="bottom" height="13" src="https://badgen.net/github/stars/second-light/sidelight?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/second-light/sidelight?style=flat&label=" /> - iOS 应用侧载管理工具，支持自动续签和更新。
 
 ## 笔记与写作
