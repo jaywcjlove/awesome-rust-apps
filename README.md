@@ -351,6 +351,7 @@ If no platform icons are displayed, it means the project supports all three plat
 
 ## Mobile
 
+- [Flick Wallet](https://github.com/xianwen/flickwallet) <img align="bottom" height="13" src="https://badgen.net/github/stars/xianwen/flickwallet?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/xianwen/flickwallet?style=flat&label=" /> - Android-only wallet whose Kotlin interface calls a Rust core through UniFFI.
 - [Sidelight](https://github.com/second-light/sidelight) <img align="bottom" height="13" src="https://badgen.net/github/stars/second-light/sidelight?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/second-light/sidelight?style=flat&label=" /> - An iOS app sideloading manager with automatic app renewal and updates.
 
 ## Notes & Writing
