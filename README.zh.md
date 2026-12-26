@@ -169,6 +169,7 @@
 - [HadesHelm](https://github.com/yungSNAT/HadesHelm) <img align="bottom" height="13" src="https://badgen.net/github/stars/yungSNAT/HadesHelm?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/yungSNAT/HadesHelm?style=flat&label=" /> - 帮你准备依据澳大利亚《隐私法》向数据经纪商提出的请求，由你用自己的邮箱发送。
 - [Strait](https://github.com/daniad6/strait) <img align="bottom" height="13" src="https://badgen.net/github/stars/daniad6/strait?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/daniad6/strait?style=flat&label=" /> - 点对点共享家庭网络，让信任的朋友直接使用，无需服务器或中继。
 - [2Secret](https://github.com/joostiphone/2Secret) <img align="bottom" height="13" src="https://badgen.net/github/stars/joostiphone/2Secret?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/joostiphone/2Secret?style=flat&label=" /> - 免费的端到端加密密码管理器，支持通行密钥、一次性验证码、共享保险库、浏览器自动填充和可自托管的同步服务器，亦有 iOS 和 Android 版本。源码可用（FSL-1.1-ALv2；每个版本发布两年后转为 Apache 2.0）。
+- [Barrette](https://github.com/Leeevai/barrette) <img align="bottom" height="13" src="https://badgen.net/github/stars/Leeevai/barrette?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/Leeevai/barrette?style=flat&label=" /> - 屏幕顶部的刘海工具，提供正在播放、剪贴板历史、文件暂存架、系统状态和启动器。
 
 ## 文件与磁盘
 
