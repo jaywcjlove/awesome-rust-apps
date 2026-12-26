@@ -445,6 +445,7 @@
 
 ## 游戏
 
+- [GIN TONIC AMERICA](https://github.com/ardu01/gin-tonic-america) <img align="bottom" height="13" src="https://badgen.net/github/stars/ardu01/gin-tonic-america?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/ardu01/gin-tonic-america?style=flat&label=" /> - Windows 游戏启动器和运行时，针对 12 GB 显存优化，需自备游戏文件；目前仅在一台电脑上测试。 ![][WINDOWS]
 - [KChess](https://github.com/ketansingrole/KChess) <img align="bottom" height="13" src="https://badgen.net/github/stars/ketansingrole/KChess?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/ketansingrole/KChess?style=flat&label=" /> - 适用于 Windows、macOS 和 Linux 的桌面国际象棋应用，可与 Stockfish 对弈或在 Lichess 上进行积分对局，用 Stockfish 复盘对局，并用 Lichess 谜题训练。
 - [LeanFPS](https://github.com/Jamailar/leanfps) <img align="bottom" height="13" src="https://badgen.net/github/stars/Jamailar/leanfps?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/Jamailar/leanfps?style=flat&label=" /> - 基于 Windows 事件跟踪的游戏性能测量工具，可对照两次游玩的帧时间、1% Low 和连续慢帧。 ![][WINDOWS]
 
