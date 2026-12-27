@@ -419,6 +419,7 @@ If no platform icons are displayed, it means the project supports all three plat
 
 - [青简 Qingjian](https://github.com/qingjian-team/qingjian) <img align="bottom" height="13" src="https://badgen.net/github/stars/qingjian-team/qingjian?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/qingjian-team/qingjian?style=flat&label=" /> - Cross-platform pinyin input method with inline translations for language learning.
 - [微明 Glimmer](https://github.com/rambocode/glimmer) <img align="bottom" height="13" src="https://badgen.net/github/stars/rambocode/glimmer?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/rambocode/glimmer?style=flat&label=" /> - A cross-platform input method.
+- [smart-t9](https://github.com/Ares123134/smart-t9) <img align="bottom" height="13" src="https://badgen.net/github/stars/Ares123134/smart-t9?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/Ares123134/smart-t9?style=flat&label=" /> - A tiny Windows tray app that debounces double-typed keys and fixes common RU/EN typos while you type. ![][WINDOWS]
 
 ## Graphics & Design
 
