@@ -394,6 +394,7 @@
 - [LightRead 轻阅](https://github.com/yzfly/LightRead) <img align="bottom" height="13" src="https://badgen.net/github/stars/yzfly/LightRead?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/yzfly/LightRead?style=flat&label=" /> - 本地优先的电子书与论文阅读器，支持藏书管理、阅读进度和批注。
 - [Papr](https://github.com/l0ng-ai/papr) <img align="bottom" height="13" src="https://badgen.net/github/stars/l0ng-ai/papr?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/l0ng-ai/papr?style=flat&label=" /> - 原生 RSS 阅读器，提供命令行工具供 AI 助手阅读、搜索和整理订阅源。
 - [Sip · 细品](https://github.com/joeseesun/sip) <img align="bottom" height="13" src="https://badgen.net/github/stars/joeseesun/sip?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/joeseesun/sip?style=flat&label=" /> - 整合文章、订阅源、播客、视频、PDF 与电子书的 AI 阅读和知识管理应用。
+- [Torto](https://github.com/TortoTech/torto) <img align="bottom" height="13" src="https://badgen.net/github/stars/TortoTech/torto?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/TortoTech/torto?style=flat&label=" /> - 支持逐块阅读的电子书阅读器，专注模式可让段落依次停在同一位置，并淡化周围文字。
 
 ## 输入法
 
