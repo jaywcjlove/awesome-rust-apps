@@ -16,8 +16,8 @@
 
 <div markdown="1">
   <sup>Using <a href="https://wangchujiang.com/#/app" target="_blank">my app</a> is also a way to <a href="https://wangchujiang.com/#/sponsor" target="_blank">support</a> me:</sup>
-  <br>
   <a target="_blank" href="https://jaywcjlove.github.io/maslink/?id=6827819649" title="Jumpro"><img alt="Jumpro" height="52" src="https://wangchujiang.com/appicon/jumpro.png"></a>
+  <br>
   <a target="_blank" href="https://wangchujiang.com/dock-lift/" title="DockLift: Windows, Here"><img alt="DockLift: Windows, Here" height="52" src="https://wangchujiang.com/appicon/dock-lift.png"></a>
   <a target="_blank" href="https://jaywcjlove.github.io/maslink/?id=6766860898" title="Zipora: Zip/RAR/7Z Unarchiver"><img alt="Zipora: Zip/RAR/7Z Unarchiver" height="52" src="https://wangchujiang.com/appicon/zipora.png"></a>
   <a target="_blank" href="https://jaywcjlove.github.io/maslink/?id=6758053530" title="Scap: Screenshot & Markup Edit for macOS"><img alt="Scap: Screenshot & Markup Edit" height="52" src="https://wangchujiang.com/appicon/scap.png"></a>
@@ -259,8 +259,8 @@ If no platform icons are displayed, it means the project supports all three plat
 - [Rexon](https://github.com/wehrwolfmann/rexon) <img align="bottom" height="13" src="https://badgen.net/github/stars/wehrwolfmann/rexon?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/wehrwolfmann/rexon?style=flat&label=" /> - A Linux desktop environment manager with a Qt/QML interface: installs and switches desktops, applies themes, extensions and Wallpaper Engine live wallpapers, and customizes Steam.
 - [rigtop](https://github.com/akivajp/rigtop) <img align="bottom" height="13" src="https://badgen.net/github/stars/akivajp/rigtop?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/akivajp/rigtop?style=flat&label=" /> - System monitor for workstations, laptops and NAS, with TUI and GUI.
 - [sbtfix](https://github.com/htsecurity/sbtfix) <img align="bottom" height="13" src="https://badgen.net/github/stars/htsecurity/sbtfix?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/htsecurity/sbtfix?style=flat&label=" /> - A macOS menu-bar app for controlling Sony headphones over Bluetooth.
+- [Shellite](https://github.com/davidValades/shellite) <img align="bottom" height="13" src="https://badgen.net/github/stars/davidValades/shellite?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/davidValades/shellite?style=flat&label=" /> - A Windows 11 shell replacement in Rust: desktop, floating-island bar, Start menu and folders with a Git repository view (branches, history, changes) and a native README reader. ![][WINDOWS]
 - [TMOP](https://github.com/tekikaito/tmop) <img align="bottom" height="13" src="https://badgen.net/github/stars/tekikaito/tmop?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/tekikaito/tmop?style=flat&label=" /> - A cross-platform task manager and hardware performance monitor for Windows, Linux, and macOS.
-
 - [vtop2](https://github.com/voquanghoa/vtop2) <img align="bottom" height="13" src="https://badgen.net/github/stars/voquanghoa/vtop2?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/voquanghoa/vtop2?style=flat&label=" /> - A graphical activity monitor for the terminal with live CPU and memory charts and a process list, a Rust rewrite of vtop.
 - [WacOS](https://github.com/renzyxreal/WacOS) <img align="bottom" height="13" src="https://badgen.net/github/stars/renzyxreal/WacOS?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/renzyxreal/WacOS?style=flat&label=" /> - A Windows 11 desktop customization suite inspired by macOS. ![][WINDOWS]
 
@@ -583,4 +583,3 @@ This work is licensed under a [Creative Commons Attribution 4.0 International Li
 [MACOS]: https://jaywcjlove.github.io/sb/ico/min-mac.svg "for macOS"
 [WINDOWS]: https://jaywcjlove.github.io/sb/ico/min-win.svg "for Windows"
 [LINUX]: https://jaywcjlove.github.io/sb/ico/min-linux.svg "for Linux"
-- [Shellite](https://github.com/davidValades/shellite) <img align="bottom" height="13" src="https://badgen.net/github/stars/davidValades/shellite?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/davidValades/shellite?style=flat&label=" /> - A Windows 11 shell replacement in Rust: desktop, floating-island bar, Start menu and folders with a Git repository view (branches, history, changes) and a native README reader. ![][WINDOWS]
