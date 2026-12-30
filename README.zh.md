@@ -173,6 +173,7 @@
 - [HadesHelm](https://github.com/yungSNAT/HadesHelm) <img align="bottom" height="13" src="https://badgen.net/github/stars/yungSNAT/HadesHelm?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/yungSNAT/HadesHelm?style=flat&label=" /> - 帮你准备依据澳大利亚《隐私法》向数据经纪商提出的请求，由你用自己的邮箱发送。
 - [Strait](https://github.com/daniad6/strait) <img align="bottom" height="13" src="https://badgen.net/github/stars/daniad6/strait?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/daniad6/strait?style=flat&label=" /> - 点对点共享家庭网络，让信任的朋友直接使用，无需服务器或中继。
 - [WinAppMigrator](https://github.com/RandyNorthrup/WinAppMigrator) <img align="bottom" height="13" src="https://badgen.net/github/stars/RandyNorthrup/WinAppMigrator?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/RandyNorthrup/WinAppMigrator?style=flat&label=" /> - 将已安装的 Windows 应用转换为一个可在另一台电脑上运行的安装程序，应用也可以来自拆下的硬盘、磁盘映像或网络中的旧 Windows 7 电脑。 ![][WINDOWS]
+- [BBC Miner 2](https://github.com/cannergtfo-commits/bbc-miner-pool) <img align="bottom" height="13" src="https://badgen.net/github/stars/cannergtfo-commits/bbc-miner-pool?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/cannergtfo-commits/bbc-miner-pool?style=flat&label=" /> - Blazar Bot Chain (BBC) 的桌面矿池挖矿程序，带有 GPU/CPU 使用率调节滑块和内置钱包。 ![][WINDOWS] ![][LINUX]
 
 ## 文件与磁盘
 
