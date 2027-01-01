@@ -287,7 +287,6 @@
 
 ## 开发
 
-- [Alcuin](https://github.com/yungSNAT/Alcuin) <img align="bottom" height="13" src="https://badgen.net/github/stars/yungSNAT/Alcuin?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/yungSNAT/Alcuin?style=flat&label=" /> - 让编程智能体把 ChatGPT 用作代码审查者的命令行工具和 MCP 服务器，每个回答都保存为持久会话。
 - [Bebok](https://github.com/henrykbrzoska/bebok) <img align="bottom" height="13" src="https://badgen.net/github/stars/henrykbrzoska/bebok?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/henrykbrzoska/bebok?style=flat&label=" /> - 本地优先的 AI 编程智能体，基于 Rust 引擎和 Tauri 桌面应用，支持任意 LLM 提供商、MCP、子智能体编排及内置浏览器验证。
 - [BigSister](https://github.com/yungSNAT/BigSister) <img align="bottom" height="13" src="https://badgen.net/github/stars/yungSNAT/BigSister?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/yungSNAT/BigSister?style=flat&label=" /> - 根据编程智能体自己的会话记录，显示其 token 用在哪里的命令行工具。
 - [Byheart](https://github.com/pzzaworks/byheart) <img align="bottom" height="13" src="https://badgen.net/github/stars/pzzaworks/byheart?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/pzzaworks/byheart?style=flat&label=" /> - 区分编程智能体查阅过的代码与凭记忆写出的代码，并对照已安装的包检查凭记忆写出的导入的命令行工具。
@@ -314,9 +313,7 @@
 
 ## 编辑器
 
-- [Alcuin](https://github.com/yungSNAT/Alcuin) <img align="bottom" height="13" src="https://badgen.net/github/stars/yungSNAT/Alcuin?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/yungSNAT/Alcuin?style=flat&label=" /> - 让编程智能体把 ChatGPT 用作代码审查者的命令行工具和 MCP 服务器，每个回答都保存为持久会话。
 - [Bebok](https://github.com/henrykbrzoska/bebok) <img align="bottom" height="13" src="https://badgen.net/github/stars/henrykbrzoska/bebok?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/henrykbrzoska/bebok?style=flat&label=" /> - 本地优先的 AI 编程智能体，基于 Rust 引擎和 Tauri 桌面应用，支持任意 LLM 提供商、MCP、子智能体编排及内置浏览器验证。
-- [BigSister](https://github.com/yungSNAT/BigSister) <img align="bottom" height="13" src="https://badgen.net/github/stars/yungSNAT/BigSister?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/yungSNAT/BigSister?style=flat&label=" /> - 根据编程智能体自己的会话记录，显示其 token 用在哪里的命令行工具。
 - [FluxCode](https://github.com/MuaraAI/FluxCode) <img align="bottom" height="13" src="https://badgen.net/github/stars/MuaraAI/FluxCode?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/MuaraAI/FluxCode?style=flat&label=" /> - 跨平台 AI 代码编辑器，集成智能体、终端与 Git 工具。
 - [Lapce](https://github.com/lapce/lapce) <img align="bottom" height="13" src="https://badgen.net/github/stars/lapce/lapce?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/lapce/lapce?style=flat&label=" /> - 基于纯 Rust 构建并支持 GPU 加速的高性能、极速开源代码编辑器。
 - [nginr](https://github.com/svviitzerland/nginr) <img align="bottom" height="13" src="https://badgen.net/github/stars/svviitzerland/nginr?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/svviitzerland/nginr?style=flat&label=" /> - 极速的 Web 服务器、反向代理、负载均衡器和 AI 网关，集于一体，支持自动 HTTPS 并内置防火墙。
