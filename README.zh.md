@@ -420,6 +420,7 @@
 
 - [青简 Qingjian](https://github.com/qingjian-team/qingjian) <img align="bottom" height="13" src="https://badgen.net/github/stars/qingjian-team/qingjian?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/qingjian-team/qingjian?style=flat&label=" /> - 带候选词译文的跨平台拼音输入法。
 - [微明 Glimmer](https://github.com/rambocode/glimmer) <img align="bottom" height="13" src="https://badgen.net/github/stars/rambocode/glimmer?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/rambocode/glimmer?style=flat&label=" /> - 跨平台输入法。
+- [Rustype](https://github.com/poopsterbate/Rustype) <img align="bottom" height="13" src="https://badgen.net/github/stars/poopsterbate/Rustype?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/poopsterbate/Rustype?style=flat&label=" /> - 离线拼音输入法，支持简繁切换、中英混输和拼写纠错。
 
 ## 图形与设计
 
